@@ -51,11 +51,17 @@ export default function ProductsPage() {
             <p className="eyebrow">02 / EXPRESS DEVELOPMENT</p>
             <h2>Accelerate the software development cycle.</h2>
             <p>Genovity's Express Development tools were created to help clients speed up development, improve productivity and reduce development costs. The legacy portfolio describes capabilities across requirement analysis, test planning, test design, execution, reporting and retesting, alongside reusable application components.</p>
-            <Link className="text-link text-link-light" href="/contact/">Discuss development acceleration <ArrowUpRight size={17}/></Link>
+            <Link className="text-link text-link-light" href="/products/express-development/">Explore Express Development <ArrowUpRight size={17}/></Link>
           </div>
         </div>
       </section>
 
+      <section className="section section-light appgen-promo-section">
+        <div className="container appgen-promo-layout">
+          <div><p className="eyebrow">04 / APPGEN</p><h2>A low-code application generator platform.</h2><p>AppGen is described in Genovity's legacy material as a platform for scalable, multilingual, cloud-based enterprise applications for web and mobile. Its original page was marked Work in Progress.</p></div>
+          <Link className="button button-primary" href="/products/appgen/">Explore AppGen <ArrowUpRight size={17}/></Link>
+        </div>
+      </section>
       <section className="section section-light platform-framework-section">
         <div className="container">
           <div className="platform-framework-copy">
