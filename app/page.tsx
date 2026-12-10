@@ -1,97 +1,110 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, ArrowRight, Building2, Code2, Network, ShieldCheck } from "lucide-react";
 import { siteContent } from "@/content/site";
-import { ProcessStep, SectionHeading, ServiceCard } from "@/components/sections";
-import { FAQAccordion } from "@/components/faq-accordion";
+
+const focusAreas = [
+  { number: "01", title: "Banking technology", detail: "Technology delivery and support shaped around banking environments." },
+  { number: "02", title: "Telecommunications", detail: "Telecom platforms, billing-related work and operator-focused solutions." },
+  { number: "03", title: "Software businesses", detail: "Offshore engineering capacity aligned with product and delivery priorities." },
+];
+
+const principles = [
+  { icon: Building2, title: "Understand the environment", detail: "Start with the business context, existing systems and the requirements that matter." },
+  { icon: Code2, title: "Deliver the agreed work", detail: "Bring software engineering, testing and implementation capabilities around a clear scope." },
+  { icon: Network, title: "Support what comes next", detail: "Keep communication, operational support and handover part of the delivery conversation." },
+];
 
 export default function HomePage() {
   return (
     <>
-      <section className="hero-shell">
-        <div className="hero-orbit hero-orbit-one" aria-hidden="true" />
-        <div className="hero-orbit hero-orbit-two" aria-hidden="true" />
-        <div className="hero-glow" aria-hidden="true" />
-        <div className="container hero-content">
-          <p className="eyebrow">GENUINELY INNOVATIVE</p>
-          <h1>Offshore software teams <span>built around your roadmap.</span></h1>
-          <p className="hero-lede">Genovity builds, tests and supports software for banking, telecom and product companies. Delivery from Cairo, Egypt.</p>
-          <div className="hero-actions">
-            <Link className="button button-primary" href="/contact/">Book a 30-minute call <ArrowUpRight size={17} aria-hidden="true" /></Link>
-            <Link className="button button-outline" href="/services/">See what we do</Link>
+      <section className="home-hero">
+        <div className="home-hero-grid container">
+          <div className="home-hero-copy">
+            <p className="home-eyebrow"><span /> SOFTWARE. SYSTEMS. SECTOR KNOWLEDGE.</p>
+            <h1>Technology expertise.<br /><em>Business understanding.</em></h1>
+            <p className="home-hero-lede">Genovity is a software solutions company working across banking, telecommunications and software businesses — combining engineering services with technology built for real operational needs.</p>
+            <div className="home-hero-actions">
+              <Link className="home-button home-button-primary" href="/contact/">Discuss a requirement <ArrowUpRight size={17} /></Link>
+              <Link className="home-text-link" href="/services/">Explore our capabilities <ArrowDownRight size={17} /></Link>
+            </div>
+            <p className="home-hero-note">CAIRO, EGYPT <span /> BANKING & FINANCIAL SERVICES <span /> TELECOMMUNICATIONS</p>
           </div>
-          <p className="hero-footnote">Engineering delivery shaped around the work ahead.</p>
+          <aside className="home-focus" aria-label="Genovity areas of focus">
+            <div className="home-focus-top"><span>GENOVITY / AREAS OF FOCUS</span><span>01—03</span></div>
+            <h2>Specialist knowledge.<br /><em>Practical delivery.</em></h2>
+            {focusAreas.map((item) => (
+              <Link className="home-focus-row" href={item.number === "01" ? "/services/banking-technology/" : item.number === "02" ? "/services/telecom-and-billing/" : "/services/offshore-software-development/"} key={item.number}>
+                <span className="home-focus-number">{item.number}</span>
+                <span><strong>{item.title}</strong><small>{item.detail}</small></span>
+                <ArrowUpRight size={17} />
+              </Link>
+            ))}
+            <div className="home-focus-foot"><span>GENUINELY INNOVATIVE</span><span className="home-focus-mark">G.</span></div>
+          </aside>
         </div>
-        <div className="hero-coordinate" aria-hidden="true">30° 00′ N&nbsp;&nbsp; 31° 00′ E</div>
+        <div className="home-hero-bottom"><div className="container"><span>SOFTWARE ENGINEERING</span><i /><span>TELECOM TECHNOLOGY</span><i /><span>BANKING TECHNOLOGY</span><i /><span>OFFSHORE DELIVERY</span></div></div>
       </section>
 
-      <section className="data-strip" aria-label="Genovity at a glance">
-        <div className="container data-strip-inner">
-          <span>Cairo, Egypt</span><span>Offshore delivery</span><span>Banking &amp; telecom</span><span>Product engineering</span>
+      <section className="home-intro section-light">
+        <div className="container home-intro-grid">
+          <div><p className="home-section-label"><span>01</span> THE COMPANY</p><h2>Specialist knowledge.<br /><em>Meaningful outcomes.</em></h2></div>
+          <div className="home-intro-copy">
+            <p className="home-lead">Technology works best when the people delivering it understand the business behind it.</p>
+            <p>Genovity provides software services and technology solutions to organisations working in demanding business environments. Our focus spans banking technology, telecommunications and software product delivery — from engineering and implementation to testing and ongoing support.</p>
+            <Link className="home-inline-link" href="/about/">Get to know Genovity <ArrowUpRight size={16} /></Link>
+          </div>
         </div>
       </section>
 
-      <section className="section section-light" id="what-we-do">
+      <section className="home-capabilities">
         <div className="container">
-          <SectionHeading eyebrow="WHAT WE DO" title="Technology delivery, from first build to ongoing support." description="A focused set of software services for organisations building and operating digital products and business systems." />
-          <div className="service-grid">
-            {siteContent.services.slice(0, 6).map((service, index) => (
-              <ServiceCard key={service.href} {...service} index={String(index + 1).padStart(2, "0")} />
+          <div className="home-section-heading">
+            <div><p className="home-section-label"><span>02</span> WHAT WE DO</p><h2>Technology services<br /><em>with a clear purpose.</em></h2></div>
+            <p>Flexible capabilities for organisations building, integrating and operating software — scoped around the work that needs to get done.</p>
+          </div>
+          <div className="home-service-list">
+            {siteContent.services.map((service, index) => (
+              <Link href={service.href} className="home-service-row" key={service.href}>
+                <span className="home-service-number">{String(index + 1).padStart(2, "0")}</span>
+                <strong>{service.title}</strong>
+                <span className="home-service-summary">{service.summary}</span>
+                <ArrowUpRight size={18} />
+              </Link>
             ))}
           </div>
-          <Link className="text-link" href="/services/">Explore all services <ArrowUpRight size={17} aria-hidden="true" /></Link>
+          <Link className="home-button home-button-outline" href="/services/">View all services <ArrowUpRight size={17} /></Link>
         </div>
       </section>
 
-      <section className="section section-dark process-section">
+      <section className="home-industries">
         <div className="container">
-          <SectionHeading eyebrow="HOW WE WORK" title="A clear path from scope to handover." description="The engagement starts with understanding the work, then moves through delivery with communication and ownership kept in view." light />
-          <div className="process-grid">
-            {siteContent.process.map((step) => <ProcessStep key={step.number} {...step} />)}
+          <p className="home-section-label home-section-label-light"><span>03</span> INDUSTRY FOCUS</p>
+          <div className="home-industries-heading"><h2>Built around the<br /><em>industries we know.</em></h2><p>Domain knowledge helps us understand the systems, workflows and technology decisions that matter in each sector.</p></div>
+          <div className="home-industry-grid">
+            <article><span>01 / FINANCIAL SERVICES</span><ShieldCheck size={25} /><h3>Banking technology</h3><p>Software delivery and technology support for banking environments, including work shaped around institutional systems and requirements.</p><Link href="/services/banking-technology/">Explore banking technology <ArrowUpRight size={16} /></Link></article>
+            <article><span>02 / TELECOMMUNICATIONS</span><Network size={25} /><h3>Telecom solutions</h3><p>Telecom-focused software services and products supporting areas such as secure onboarding, identity verification and provisioning.</p><Link href="/products/star-suite/">Discover Star-Suite <ArrowUpRight size={16} /></Link></article>
+            <article><span>03 / SOFTWARE COMPANIES</span><Code2 size={25} /><h3>Software engineering</h3><p>Offshore development, software testing and delivery support for product companies and solution providers.</p><Link href="/services/offshore-software-development/">Explore engineering services <ArrowUpRight size={16} /></Link></article>
           </div>
         </div>
       </section>
 
-      <section className="section product-section">
-        <div className="container product-layout">
-          <div className="product-copy">
-            <p className="eyebrow">GENOVITY PRODUCT</p>
-            <p className="product-kicker">STAR-SUITE</p>
-            <h2>Digital onboarding and identity capabilities for telecom.</h2>
-            <p>Genovity Star-Suite brings together secure onboarding, automated provisioning and digital identity verification for telecom operators.</p>
-            <Link className="button button-primary" href="/products/star-suite/">Discover Star-Suite <ArrowUpRight size={17} aria-hidden="true" /></Link>
-          </div>
-          <div className="product-visual" role="img" aria-label="Abstract geometric illustration representing connected onboarding and identity workflows">
-            <div className="visual-ring ring-a" /><div className="visual-ring ring-b" />
-            <div className="visual-core"><span>STAR</span><strong>SUITE</strong></div>
-            <span className="visual-node node-a">IDENTITY</span>
-            <span className="visual-node node-b">ONBOARDING</span>
-            <span className="visual-node node-c">PROVISIONING</span>
-          </div>
+      <section className="home-product">
+        <div className="container home-product-grid">
+          <div><p className="home-section-label"><span>04</span> A GENOVITY PRODUCT</p><p className="home-product-kicker">STAR-SUITE</p><h2>Digital onboarding and identity capabilities for telecom.</h2><p className="home-product-copy">Genovity Star-Suite brings together secure onboarding, automated provisioning and digital identity verification for telecom operators.</p><Link className="home-button home-button-primary" href="/products/star-suite/">Explore Star-Suite <ArrowUpRight size={17} /></Link></div>
+          <div className="home-product-art" aria-label="Star-Suite product identity graphic"><div className="home-product-orbit orbit-one" /><div className="home-product-orbit orbit-two" /><div className="home-product-core"><span>GENOVITY</span><strong>STAR<span>SUITE</span></strong><small>TELECOM BUSINESS PLATFORM</small></div><span className="home-product-node node-one">IDENTITY</span><span className="home-product-node node-two">ONBOARDING</span><span className="home-product-node node-three">PROVISIONING</span></div>
         </div>
       </section>
 
-      <section className="section section-light why-section">
-        <div className="container why-layout">
-          <div>
-            <SectionHeading eyebrow="DELIVERY FROM CAIRO" title="A practical base for distributed teams." description="Genovity delivers from Cairo, Egypt, with access to a deep software engineering talent pool and overlapping working hours with Europe and the Gulf." />
-            <Link className="text-link" href="/about/">More about Genovity <ArrowUpRight size={17} aria-hidden="true" /></Link>
-          </div>
-          <div className="why-mark" aria-hidden="true"><span>CAIRO</span><strong>EGYPT</strong><i>30°N / 31°E</i></div>
+      <section className="home-approach section-light">
+        <div className="container">
+          <div className="home-section-heading"><div><p className="home-section-label"><span>05</span> HOW WE WORK</p><h2>Clear scope.<br /><em>Considered delivery.</em></h2></div><p>Every engagement begins with the environment and requirements. The right capabilities and delivery approach follow from there.</p></div>
+          <div className="home-principles">{principles.map(({ icon: Icon, title, detail }, index) => <article key={title}><span>0{index + 1}</span><Icon size={24} /><h3>{title}</h3><p>{detail}</p></article>)}</div>
+          <div className="home-cairo-note"><span>DELIVERY BASE</span><strong>Cairo, Egypt</strong><p>Working with organisations across banking, telecom and software.</p><Link href="/about/">More about our company <ArrowRight size={16} /></Link></div>
         </div>
       </section>
 
-      <section className="section section-dark faq-section">
-        <div className="container faq-layout">
-          <div><SectionHeading eyebrow="GOOD TO KNOW" title="A few useful answers." description="A quick overview of Genovity's location, services and product focus." light /><Link className="text-link text-link-light" href="/contact/">Talk to the team <ArrowUpRight size={17} aria-hidden="true" /></Link></div>
-          <FAQAccordion items={siteContent.faqs} />
-        </div>
-      </section>
-
-      <section className="contact-band">
-        <div className="container contact-band-inner">
-          <div><p className="eyebrow">START A CONVERSATION</p><h2>Tell us what you’re building.</h2><p>Discuss your software delivery needs with Genovity.</p></div>
-          <Link className="button button-light" href="/contact/">Contact Genovity <ArrowUpRight size={17} aria-hidden="true" /></Link>
-        </div>
+      <section className="home-contact">
+        <div className="container home-contact-inner"><div><p className="home-section-label home-section-label-light"><span>06</span> START A CONVERSATION</p><h2>Tell us what your business needs to move forward.</h2><p>Share the challenge, system or delivery requirement you are working through. We’ll help identify where Genovity can contribute.</p></div><Link className="home-button home-button-light" href="/contact/">Contact Genovity <ArrowUpRight size={17} /></Link></div>
       </section>
     </>
   );
