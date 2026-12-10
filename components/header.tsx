@@ -2,15 +2,15 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, BriefcaseBusiness, Layers3, Building2, UsersRound, Mail, ArrowUpRight } from "lucide-react";
 import { BrandMark } from "@/components/brand-mark";
 
 const links = [
-  { href: "/services/", label: "Services" },
-  { href: "/products/", label: "Products" },
-  { href: "/about/", label: "About" },
-  { href: "/team/", label: "Team" },
-  { href: "/contact/", label: "Contact" },
+  { href: "/services/", label: "Services", icon: BriefcaseBusiness },
+  { href: "/products/", label: "Products", icon: Layers3 },
+  { href: "/about/", label: "About", icon: Building2 },
+  { href: "/team/", label: "Team", icon: UsersRound },
+  { href: "/contact/", label: "Contact", icon: Mail },
 ];
 
 export function Header() {
@@ -38,15 +38,15 @@ export function Header() {
       <div className="header-inner container">
         <BrandMark background="dark" priority />
         <nav className="desktop-nav" aria-label="Main navigation">
-          {links.map((link) => <Link key={link.href} href={link.href}>{link.label}</Link>)}
-          <Link className="button button-primary header-cta" href="/contact/">Book a call</Link>
+          {links.map(({ href, label, icon: Icon }) => <Link key={href} href={href}><Icon size={15} aria-hidden="true" />{label}</Link>)}
+          <Link className="button button-primary header-cta" href="/contact/">Book a call <ArrowUpRight size={16} aria-hidden="true" /></Link>
         </nav>
         <button className="menu-toggle" type="button" aria-label={open ? "Close navigation" : "Open navigation"} aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen((value) => !value)}>
           {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
       </div>
       <nav id="mobile-navigation" className={`mobile-nav${open ? " is-open" : ""}`} aria-label="Mobile navigation" aria-hidden={!open} inert={!open}>
-        {links.map((link) => <Link key={link.href} href={link.href} onClick={() => setOpen(false)}>{link.label}</Link>)}
+        {links.map(({ href, label, icon: Icon }) => <Link key={href} href={href} onClick={() => setOpen(false)}><Icon size={19} aria-hidden="true" />{label}<ArrowUpRight size={17} aria-hidden="true" /></Link>)}
         <a href="tel:+20238251849">+202 38 25 18 49</a>
         <Link className="button button-primary" href="/contact/" onClick={() => setOpen(false)}>Book a call</Link>
       </nav>
