@@ -1,6 +1,8 @@
+import tseslint from "typescript-eslint";
 import nextPlugin from "@next/eslint-plugin-next";
 
-export default [
+export default tseslint.config(
+  ...tseslint.configs.recommended,
   {
     files: ["**/*.{js,jsx,ts,tsx}"],
     plugins: { "@next/next": nextPlugin },
@@ -11,4 +13,4 @@ export default [
   {
     ignores: [".next/**", "out/**", "node_modules/**", "next-env.d.ts"],
   },
-];
+);
