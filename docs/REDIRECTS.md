@@ -1,6 +1,6 @@
 # Legacy URL redirects
 
-**Status:** 32 approved legacy `/service/` demo redirects and four additional exact page redirects are implemented in `public/_redirects`. Full WordPress migration sign-off is still pending the original sitemap/crawl.
+**Status:** 32 approved legacy `/service/` demo redirects, four additional exact page redirects and a legacy team-profile wildcard are implemented in `public/_redirects`. Full WordPress migration sign-off is still pending the original sitemap/crawl.
 
 ## Implemented exact redirects
 
@@ -47,6 +47,7 @@ Additional exact page redirects:
 |---|---|
 | `/about-us/` | `/about/` |
 | `/management-team/` | `/team/` |
+| `/team/*` (individual legacy team profiles) | `/team/` |
 | `/compnay-profile/` | `/contact/` |
 | `/privacy-policy/` | `/privacy/` |
 
