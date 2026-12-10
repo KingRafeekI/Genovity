@@ -1,0 +1,21 @@
+import type { MetadataRoute } from "next";
+
+const routes = [
+  "/", "/services/", "/products/", "/products/star-suite/",
+  "/about/", "/team/", "/contact/", "/privacy/",
+  "/services/offshore-software-development/",
+  "/services/banking-technology/",
+  "/services/telecom-and-billing/",
+  "/services/software-testing-and-qc/",
+  "/services/application-support/",
+  "/services/implementation/",
+  "/services/localization/",
+  "/services/offshore-centre-management/",
+];
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  return routes.map((route) => ({
+    url: "https://genovity.com" + route,
+    lastModified: new Date("2026-12-10"),
+  }));
+}
