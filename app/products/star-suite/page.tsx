@@ -39,7 +39,7 @@ const modules = [
 export default function StarSuitePage() {
   return (
     <>
-      <section className="page-hero page-hero-product">
+      <section className="page-hero page-hero-product starsuite-hero">
         <div className="container">
           <p className="eyebrow">GENOVITY PRODUCT / STAR-SUITE</p>
           <h1>Connected applications for telecom operations.</h1>
