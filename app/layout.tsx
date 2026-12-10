@@ -26,6 +26,19 @@ export const metadata: Metadata = {
   },
   description:
     "Genovity builds, tests and supports software for banking, telecom and product companies. Delivery from Cairo, Egypt.",
+  applicationName: "Genovity",
+  openGraph: {
+    type: "website",
+    siteName: "Genovity",
+    title: "Genovity | Offshore Software Engineering",
+    description: "Software engineering and delivery from Cairo, Egypt for banking, telecom and product companies.",
+    url: "https://genovity.com/",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Genovity | Offshore Software Engineering",
+    description: "Software engineering and delivery from Cairo, Egypt for banking, telecom and product companies.",
+  },
   robots: { index: true, follow: true },
 };
 
