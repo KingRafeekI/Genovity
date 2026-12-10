@@ -24,5 +24,9 @@
     "tailwindcss": "latest",
     "typescript": "latest",
     "@next/eslint-plugin-next": "latest"
+  },
+  "engines": {
+    "node": ">=20.9.0",
+    "npm": ">=10.0.0"
   }
 }
