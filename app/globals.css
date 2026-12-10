@@ -809,3 +809,20 @@ a:focus-visible,button:focus-visible{outline-offset:4px}
 .service-specific-image:hover img,.starsuite-module-image:hover img,.about-photo-panel:hover img,.product-family-image:hover img{transform:scale(1.035)}
 .team-leadership{background-image:radial-gradient(ellipse 35% 45% at 100% 12%,rgba(128,40,58,.06),transparent 75%)}
 @media(prefers-reduced-motion:reduce){.service-specific-image img,.starsuite-module-image img,.about-photo-panel img,.value-graphic img,.team-person-photo img,.product-family-image img{transition:none}}
+
+
+.starsuite-platform-layout{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.starsuite-platform-layout h2{margin:0;color:#fff;font:600 clamp(2.2rem,4.2vw,3.8rem)/1.08 var(--font-display);letter-spacing:-.04em}
+.starsuite-platform-layout>div>p:not(.eyebrow){color:var(--color-text-dark-muted)}
+@keyframes genovity-rise-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes genovity-nav-in{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+@keyframes genovity-atmosphere{from{transform:translate3d(-1%,0,0) scale(1)}to{transform:translate3d(1.2%,1%,0) scale(1.04)}}
+.hero-actions .button,.contact-band .button,.header-cta{animation:genovity-rise-in .65s cubic-bezier(.2,.7,.2,1) both}
+.hero-actions .button:nth-child(2){animation-delay:100ms}
+.desktop-nav>a:not(.button){animation:genovity-nav-in .45s ease-out both}
+.desktop-nav>a:nth-child(2){animation-delay:35ms}.desktop-nav>a:nth-child(3){animation-delay:70ms}.desktop-nav>a:nth-child(4){animation-delay:105ms}.desktop-nav>a:nth-child(5){animation-delay:140ms}
+.brand-hero:after,.page-hero:after,.team-hero:after,.about-photo-hero:after{animation:genovity-atmosphere 18s ease-in-out infinite alternate}
+.menu-toggle{transition:transform .25s ease,background-color .25s ease,border-color .25s ease}
+.menu-toggle:hover{transform:rotate(5deg);background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.65)}
+@media(max-width:900px){.starsuite-platform-layout{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.hero-actions .button,.contact-band .button,.header-cta,.desktop-nav>a:not(.button),.brand-hero:after,.page-hero:after,.team-hero:after,.about-photo-hero:after{animation:none}.menu-toggle{transition:none}}
