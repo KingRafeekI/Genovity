@@ -38,13 +38,13 @@ export default function AboutPage() {
             <h2 id="mission-title">Make technology work meaningfully for the people and businesses it serves.</h2>
             <p>To deliver innovative technologies, industry-focused expert consulting and genuine support services that enable our clients to achieve their mission. Our goal is always to sustain the satisfaction of our clients, employees and shareholders.</p>
           </div>
-          <div className="about-photo-panel"><Image src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1500&q=88" alt="Colleagues collaborating around a laptop" fill sizes="(max-width: 900px) 100vw, 50vw" unoptimized style={{objectFit:"cover"}} /></div>
+          <div className="about-photo-panel"><Image src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1500&q=88" alt="Contemporary workplace architecture and natural light" fill sizes="(max-width: 900px) 100vw, 50vw" unoptimized style={{objectFit:"cover"}} /></div>
         </div>
       </section>
 
       <section className="purpose-section vision-section section">
         <div className="container purpose-grid purpose-grid-reverse">
-          <div className="about-photo-panel"><Image src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1500&q=88" alt="Contemporary professional office with natural light" fill sizes="(max-width: 900px) 100vw, 50vw" unoptimized style={{objectFit:"cover"}} /></div>
+          <div className="about-photo-panel"><Image src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1500&q=88" alt="Modern office architecture with glass and daylight" fill sizes="(max-width: 900px) 100vw, 50vw" unoptimized style={{objectFit:"cover"}} /></div>
           <div className="purpose-copy">
             <p className="eyebrow">02 / OUR VISION</p>
             <h2>To be a trusted technology name with a positive regional impact.</h2>
@@ -74,7 +74,18 @@ export default function AboutPage() {
           <div><p>Genovity is located in 6th of October City, Cairo. Our location connects the company to Egypt’s software engineering talent and working-hour overlap with Europe and the Gulf.</p><p>Our service scope includes offshore software development, testing and quality control, application support, implementation, localization, technical communication and offshore centre management.</p><Link className="text-link" href="/services/">Explore our services <ArrowUpRight size={17} aria-hidden="true" /></Link></div>
         </div>
       </section>
-      <section className="section section-dark"><div className="container about-focus"><p className="eyebrow">AREAS OF FOCUS</p><h2>Banking technology. Telecom and billing. Product engineering.</h2><p>These are the environments and delivery needs reflected in Genovity's current service and product offering.</p><Link className="button button-outline" href="/contact/">Start a conversation</Link></div></section>
+      <section className="section section-dark about-ecosystem-section">
+        <div className="container about-ecosystem-layout">
+          <div><p className="eyebrow">04 / THE GENOVITY IDEA</p><h2>A technology services ecosystem built on shared success.</h2></div>
+          <div><p>Genovity was founded around the idea of connecting technology service providers and clients through a collaborative ecosystem. The legacy company platform concept, Silicon-Bridge, was created to facilitate the exchange of technology services through a virtual business hub.</p><p>Our philosophy is based on win-win client relationships, committed delivery aligned with client needs, industry specialisation, scalable high-performance solutions and the satisfaction of clients, employees, partners and shareholders.</p><Link className="text-link text-link-light" href="/contact/">Talk with Genovity <ArrowUpRight size={17}/></Link></div>
+        </div>
+      </section>
+      <section className="section section-light about-export-section">
+        <div className="container about-export-layout">
+          <div><p className="eyebrow">05 / EGYPT DELIVERY BASE</p><h2>Connecting local technology capability with international demand.</h2></div>
+          <div><p>Genovity's legacy company profile identifies membership in the MCIT–ITIDA Export-IT programme since 2021. The original site also identifies international target markets including the USA, UK, Canada, Egypt, the GCC, Africa, Lebanon, India, Pakistan and the Philippines.</p><p>These are historical company-profile details and market focus references, not a claim that Genovity currently maintains active clients in every listed market.</p><a className="text-link" href="https://itida.gov.eg/English/Programs/Export-IT%20Rebate%20Program%202017/Pages/default.aspx" target="_blank" rel="noreferrer">Explore the Export-IT programme <ArrowUpRight size={17}/></a></div>
+        </div>
+      </section>
     </>
   );
 }
