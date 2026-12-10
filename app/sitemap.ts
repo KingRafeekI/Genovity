@@ -6,8 +6,6 @@ const routes = [
   "/", "/services/", "/products/", "/products/star-suite/", "/products/appgen/", "/products/express-development/",
   "/about/", "/team/", "/contact/", "/privacy/", "/blog/",
   "/services/offshore-software-development/",
-  "/services/banking-technology/",
-  "/services/telecom-and-billing/",
   "/services/software-testing-and-qc/",
   "/services/application-support/",
   "/services/implementation/",
