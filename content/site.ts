@@ -1,8 +1,8 @@
 export const siteContent = {
   services: [
     { title: "Offshore software development", href: "/services/offshore-software-development/", summary: "Dedicated software engineering capacity aligned with your product roadmap and delivery priorities." },
-    { title: "Banking technology", href: "/services/banking-technology/", summary: "Software delivery and technology support for banking environments and financial services." },
-    { title: "Telecom and billing", href: "/services/telecom-and-billing/", summary: "Technology delivery for telecom operators, billing environments and related platforms." },
+    { title: "On-Track banking expert services", href: "/services/on-track-banking/", summary: "Technology consulting for core banking, CRM, payments and digital banking." },
+    { title: "On-Track telecom expert services", href: "/services/on-track-telco/", summary: "Telecom system integration, data migration, BSS/OSS, CRM, provisioning and revenue assurance." },
     { title: "Software testing and QC", href: "/services/software-testing-and-qc/", summary: "Structured testing and quality control throughout the software delivery lifecycle." },
     { title: "Application support", href: "/services/application-support/", summary: "Remote or on-site application support to help teams maintain day-to-day operations." },
     { title: "Implementation", href: "/services/implementation/", summary: "Remote or on-site implementation support for software and business applications." },
