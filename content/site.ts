@@ -20,6 +20,6 @@ export const siteContent = {
     { question: "Can support be remote or on-site?", answer: "Application support and implementation services are available remotely or on-site." },
     { question: "What software services are available?", answer: "Services include offshore software development, software testing and quality control, application support, implementation, localization, technical communication and offshore centre management." },
     { question: "What is Genovity Star-Suite?", answer: "Star-Suite is a Genovity product for telecom operators, with capabilities covering secure onboarding, automated provisioning and digital identity verification." },
-    { question: "How can I discuss a project?", answer: "Use the contact page to reach Genovity by phone or submit a project enquiry once the website contact endpoint has been configured." }
+    { question: "How can I discuss a project?", answer: "Use the contact page to reach Genovity by phone or email. If an online form endpoint is not configured, the enquiry form prepares an email in your email application." }
   ]
 } as const;
