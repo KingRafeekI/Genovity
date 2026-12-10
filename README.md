@@ -38,7 +38,7 @@ The current contact form has a no-backend fallback: it validates the fields and 
 
 ## Quality checks
 
-A GitHub Actions workflow is configured to run ESLint and the static production build for pushes and pull requests to `main`. A generated `package-lock.json` is committed. CI uses `npm ci` on Node.js 22 for reproducible installs. The `verify:static` command checks the exported routes, metadata files, redirects, headers and both logo assets.
+A GitHub Actions workflow runs on pushes and pull requests to `main`. The latest verified run passed `npm ci`, ESLint, `next build` and `verify:static` (24 required export files found). A generated `package-lock.json` is committed. CI uses `npm ci` on Node.js 22 for reproducible installs. The `verify:static` command checks the exported routes, metadata files, redirects, headers and both logo assets.
 
 ## Brand and content constraints
 
