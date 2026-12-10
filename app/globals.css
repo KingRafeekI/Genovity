@@ -631,3 +631,11 @@ body::before{content:"";position:fixed;z-index:-1;inset:0;pointer-events:none;op
 .value-index{display:block;margin:1rem 1.2rem;color:var(--color-burgundy);font-size:.7rem;font-weight:700;letter-spacing:.14em}
 @media(max-width:900px){.team-grid{grid-template-columns:1fr}.team-heading{display:block}.team-heading>p{margin-top:1.2rem}.team-culture{grid-template-columns:1fr}.team-culture-image{min-height:340px}.home-product-photo{min-height:340px}.about-photo-panel{min-height:340px}}
 @media(max-width:600px){.team-hero{min-height:540px}.team-hero-content,.about-photo-hero-copy{padding-block:8rem 3rem}.team-person{grid-template-columns:1fr}.team-person-photo{min-height:360px}.team-person-3 .team-person-photo,.team-person-5 .team-person-photo{min-height:320px}.home-hero-image-credit{left:1rem;right:auto;font-size:.58rem}.about-photo-hero{min-height:540px}}
+
+
+/* Shared photographic banner for all remaining interior routes */
+.page-hero{position:relative;isolation:isolate;overflow:hidden;background:#04182F url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2200&q=88") center/cover no-repeat;color:#fff}
+.page-hero:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(4,24,47,.94),rgba(4,24,47,.68) 60%,rgba(4,24,47,.32))}
+.page-hero .container{position:relative;z-index:1}
+.page-hero h1{color:#fff}
+.page-hero p:not(.eyebrow){color:#e1e8f0}
