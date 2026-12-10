@@ -20,7 +20,7 @@ export default function TeamPage() {
   return (
     <>
       <section className="team-hero">
-        <div className="team-hero-photo" role="img" aria-label="Technology professionals collaborating in a modern workplace" />
+        <div className="team-hero-photo" role="img" aria-label="Contemporary glass architecture" />
         <div className="team-hero-shade" />
         <div className="container team-hero-content">
           <p className="eyebrow">THE PEOPLE BEHIND GENOVITY</p>
@@ -52,7 +52,7 @@ export default function TeamPage() {
         </div>
       </section>
       <section className="team-culture">
-        <div className="team-culture-image" role="img" aria-label="Colleagues working together around a table" />
+        <div className="team-culture-image" role="img" aria-label="Contemporary office interior" />
         <div className="team-culture-copy">
           <p className="eyebrow">ONE TEAM. SHARED RESPONSIBILITY.</p>
           <h2>Good technology is built by people who take ownership.</h2>
