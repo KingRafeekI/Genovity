@@ -36,7 +36,7 @@ export default function AboutPage() {
           <div className="purpose-copy">
             <p className="eyebrow">01 / OUR MISSION</p>
             <h2 id="mission-title">Make technology work meaningfully for the people and businesses it serves.</h2>
-            <p>To deliver innovative technologies, industry-focused expert consulting and genuine support services that enable our clients to achieve their mission. Our goal is always to sustain the satisfaction of our clients, employees and shareholders.</p>
+            <p>To deliver innovative technologies, industry-focused expert consulting and genuine support services that enable our clients to achieve their mission. We build long-lasting client relationships through trust, transparency and customer focus, while sustaining the satisfaction of our clients, employees and shareholders.</p>
           </div>
           <div className="about-photo-panel"><Image src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1500&q=88" alt="Contemporary workplace architecture and natural light" fill sizes="(max-width: 900px) 100vw, 50vw" unoptimized style={{objectFit:"cover"}} /></div>
         </div>
@@ -48,7 +48,7 @@ export default function AboutPage() {
           <div className="purpose-copy">
             <p className="eyebrow">02 / OUR VISION</p>
             <h2>To be a trusted technology name with a positive regional impact.</h2>
-            <p>To be known as one of the most experienced regional technology brands, reflecting a positive impact on our customers.</p>
+            <p>To be known as one of the most experienced regional technology brands, reflecting a positive impact on our customers. We aspire to become a trusted strategic provider to international clients, building long-term partnerships through expertise, customer focus and continuous improvement.</p>
           </div>
         </div>
       </section>
@@ -71,7 +71,7 @@ export default function AboutPage() {
       <section className="section section-light about-base-section" id="cairo">
         <div className="container about-content">
           <div><p className="eyebrow">OUR BASE</p><h2>Working from Cairo, Egypt.</h2></div>
-          <div><p>Genovity is located in 6th of October City, Cairo. Our location connects the company to Egypt’s software engineering talent and working-hour overlap with Europe and the Gulf.</p><p>Our service scope includes offshore software development, testing and quality control, application support, implementation, localization, technical communication and offshore centre management.</p><Link className="text-link" href="/services/">Explore our services <ArrowUpRight size={17} aria-hidden="true" /></Link></div>
+          <div><p>Genovity is located in 6th of October City, Cairo. Our location connects the company to Egypt’s software engineering talent and working-hour overlap with Europe and the Gulf.</p><p>Our service scope includes offshore software development, testing and quality control, application support, implementation, localization, technical communication and offshore centre management.</p><p>The management team’s stated experience spans telecommunications, banking and finance, software engineering and offshore development, systems integration and enterprise architecture. The original company profile also notes international business exposure and executive relationships across North America, the UK, Africa, the Middle East and Gulf region, India, Pakistan and the Philippines.</p><Link className="text-link" href="/services/">Explore our services <ArrowUpRight size={17} aria-hidden="true" /></Link></div>
         </div>
       </section>
       <section className="section section-dark about-ecosystem-section">
