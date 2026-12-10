@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { Inter, Poppins } from "next/font/google";
 import "./globals.css";
+import "./brand-refresh.css";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
+import { ScrollReveal } from "@/components/scroll-reveal";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -51,6 +53,7 @@ export default function RootLayout({
       <body className={`${inter.variable} ${poppins.variable}`}>
         <a className="skip-link" href="#main-content">Skip to content</a>
         <Header />
+        <ScrollReveal />
         <main id="main-content">{children}</main>
         <Footer />
       </body>
