@@ -826,3 +826,17 @@ a:focus-visible,button:focus-visible{outline-offset:4px}
 .menu-toggle:hover{transform:rotate(5deg);background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.65)}
 @media(max-width:900px){.starsuite-platform-layout{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.hero-actions .button,.contact-band .button,.header-cta,.desktop-nav>a:not(.button),.brand-hero:after,.page-hero:after,.team-hero:after,.about-photo-hero:after{animation:none}.menu-toggle{transition:none}}
+
+
+/* Final Team portrait system: one consistent editorial portrait frame per person */
+.team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3.5rem 2rem;align-items:start}
+.team-person{display:flex;flex-direction:column;gap:1.25rem;border:0;padding:0;min-width:0}
+.team-person-photo,.team-person-3 .team-person-photo,.team-person-5 .team-person-photo{width:100%;height:auto;min-height:0;aspect-ratio:4/5;max-height:none;border-radius:4px 34% 4px 4px;overflow:hidden;background:#dfe4e8}
+.team-person-photo img{object-fit:cover!important;object-position:center 18%!important}
+.team-person-copy{align-self:stretch;padding:0}
+.team-person-index{margin:0 0 .8rem}
+.team-person h3{font-size:1.55rem}
+.team-person-role{margin:.45rem 0 .7rem}
+@media(max-width:900px){.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.team-person-photo,.team-person-3 .team-person-photo,.team-person-5 .team-person-photo{aspect-ratio:4/5}}
+@media(max-width:560px){.team-grid{grid-template-columns:1fr;gap:2.5rem}.team-person{max-width:430px;margin-inline:auto}.team-person-photo,.team-person-3 .team-person-photo,.team-person-5 .team-person-photo{aspect-ratio:4/5}}
+@media(max-width:900px){.menu-toggle{display:inline-flex!important;visibility:visible!important;opacity:1!important}.mobile-nav{display:flex!important}}
