@@ -16,6 +16,7 @@ Use this checklist for a preview deployment. Do not change production DNS or rep
 - [ ] npm install
 - [ ] npm run lint
 - [ ] npm run build
+- [ ] npm run verify:static
 - [ ] Confirm the out/ directory contains all intended routes, 404.html, sitemap.xml, robots.txt, _headers and _redirects.
 - [ ] Test all navigation and internal links.
 - [ ] Test 360px, 375px, 768px, 1024px and 1440px layouts.
