@@ -7,15 +7,13 @@ type BrandMarkProps = {
 };
 
 export function BrandMark({ background = "dark", priority = false }: BrandMarkProps) {
-  const logo = background === "dark"
-    ? "/brand/genovity-logo-dark.svg"
-    : "/brand/genovity-logo-light.svg";
-
+  // Use the supplied original navy-and-burgundy artwork on a white field.
+  // The SVG itself is never recolored, filtered, or modified.
   return (
     <Link className={`brand-mark brand-mark-${background}`} href="/" aria-label="Genovity home">
       <Image
         className="brand-mark-image"
-        src={logo}
+        src="/brand/genovity-logo-light.svg"
         width={607}
         height={180}
         alt="Genovity — Genuinely Innovative"
