@@ -9,13 +9,13 @@ export const metadata = {
 };
 
 const values = [
-  { title: "Innovation", note: "We foster creative thinking and explore new ideas to deliver value and drive continuous progress.", image: "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=900&q=85" },
-  { title: "Passion", note: "We bring genuine enthusiasm to technology, excellence and our clients’ success.", image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85" },
-  { title: "Ownership", note: "We take responsibility for our work, actions and outcomes, and remain accountable as a team.", image: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=85" },
-  { title: "Continuous Improvement", note: "We keep learning, refining our work and looking for better ways to deliver.", image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=85" },
-  { title: "Integrity", note: "We act with honesty, transparency and ethical standards in every interaction.", image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85" },
-  { title: "Teamwork", note: "We collaborate in a supportive environment that values different viewpoints.", image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=85" },
-  { title: "Care", note: "We put clients, employees and partners first through support and lasting relationships.", image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=85" },
+  { title: "Innovation", note: "We foster creative thinking and explore new ideas to deliver value and drive continuous progress.", image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85" },
+  { title: "Passion", note: "We bring genuine enthusiasm to technology, excellence and our clients’ success.", image: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85" },
+  { title: "Ownership", note: "We take responsibility for our work, actions and outcomes, and remain accountable as a team.", image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85" },
+  { title: "Continuous Improvement", note: "We keep learning, refining our work and looking for better ways to deliver.", image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85" },
+  { title: "Integrity", note: "We act with honesty, transparency and ethical standards in every interaction.", image: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85" },
+  { title: "Teamwork", note: "We collaborate in a supportive environment that values different viewpoints.", image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=85" },
+  { title: "Care", note: "We put clients, employees and partners first through support and lasting relationships.", image: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85" },
 ];
 
 export default function AboutPage() {
@@ -38,7 +38,7 @@ export default function AboutPage() {
             <h2 id="mission-title">Make technology work meaningfully for the people and businesses it serves.</h2>
             <p>To deliver innovative technologies, industry-focused expert consulting and genuine support services that enable our clients to achieve their mission. Our goal is always to sustain the satisfaction of our clients, employees and shareholders.</p>
           </div>
-          <div className="about-photo-panel"><Image src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1500&q=88" alt="Colleagues collaborating around a laptop" fill sizes="(max-width: 900px) 100vw, 50vw" unoptimized style={{objectFit:"cover"}} /></div>
+          <div className="about-photo-panel"><Image src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1500&q=88" alt="Colleagues collaborating around a laptop" fill sizes="(max-width: 900px) 100vw, 50vw" unoptimized style={{objectFit:"cover"}} /></div>
         </div>
       </section>
 
