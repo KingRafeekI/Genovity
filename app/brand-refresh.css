@@ -65,28 +65,25 @@ h1, h2, h3, h4 { font-weight: 700 !important; }
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: #04182f;
+  background:
+    linear-gradient(90deg, rgba(4,24,47,.98) 0%, rgba(4,24,47,.90) 44%, rgba(4,24,47,.48) 100%),
+    url("https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=2200&q=88") center 48% / cover;
 }
 .starsuite-hero::before {
   content: "";
   position: absolute;
-  z-index: -1;
-  inset: 0;
-  background:
-    linear-gradient(90deg, rgba(4,24,47,.98) 0%, rgba(4,24,47,.9) 44%, rgba(4,24,47,.48) 100%),
-    url("https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=2200&q=88") center 48% / cover;
+  display: none;
 }
 .starsuite-hero .container { position: relative; z-index: 1; }
 
-/* Team photographs share one consistent editorial frame.
-   AI retouching is intentionally not simulated with CSS filters. */
+/* Team photographs share one consistent editorial frame and neutral brand backdrop. */
 .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
  .team-person-photo {
   aspect-ratio: 4 / 5;
   background: #f2f4f6;
   min-height: 0 !important;
   height: auto;
-  background: #dfe4e8;
+  background: #f2f4f6;
   border-radius: 3px 30px 3px 3px;
 }
 .team-person-photo img {
