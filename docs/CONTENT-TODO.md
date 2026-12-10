@@ -4,7 +4,7 @@ This list distinguishes implemented fallbacks from decisions or source assets th
 
 ## Brand assets and approvals
 
-- **Logo is now implemented.** The horizontal dark and light SVG variants were extracted as vector artwork from the supplied official 2017 Genovity Brand Guide PDF and are used in the header/footer. The original standalone 607×160 master files were not present in the Library; if supplied later, compare and replace only if they are the approved current masters. See `public/brand/README.md`.
+- **Logo is now implemented.** The horizontal dark and light SVG variants were extracted as vector artwork from the supplied official 2017 Genovity Brand Guide PDF and are used in the header/footer. The original standalone 607×160 master files were not present in the Library; if supplied later, compare and replace only if they are the approved current masters. See `docs/BRAND-ASSETS.md`.
 - Supply real team portraits and written consent if portraits are wanted.
 - Confirm the five published team names and their current titles. The public Team page intentionally avoids unverified individual profiles.
 - Confirm the exact current copy and source URL for the existing blog post “Telco Billing System Implementation Methodology” dated 27 July 2023. The blog archive page lists the article but does not invent or republish its body.
