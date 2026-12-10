@@ -40,7 +40,7 @@ This is an initial working build, not a verified pixel-perfect reproduction of e
 The live site currently presents a browser verification challenge to automated inspection. Therefore:
 1. The current header navigation is a clean proposed information architecture, not guaranteed to match every existing dropdown label/order exactly.
 2. Some explanatory text is condensed for the redesign; confirm all approved source copy before launch.
-3. Official Genovity logo files, executive portraits, product imagery, partner logos, testimonials, certificates, and any approved fonts must be added from company-owned assets. The logo SVG is a vector redraw guided by the public corporate profile, not the original source artwork. Product illustrations and executive initials remain placeholders until approved assets are supplied.
+3. The supplied Genovity emblem is represented by a traced SVG asset; compare it with the original master artwork before production. Executive initials and fabricated profile blocks have been removed rather than presented as portraits. Product mock screenshots have been replaced with restrained typographic product panels. Add only approved company-owned portraits, product screenshots, partner logos, testimonials, certificates and licensed font files.
 4. Validate all URLs, phone numbers, legal notices, contact forms, analytics, SEO metadata and accessibility before production deployment.
 5. No production website has been modified or published by this repository.
 
