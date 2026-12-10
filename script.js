@@ -1,38 +1,43 @@
-const toggle = document.querySelector('.menu-toggle');
-const nav = document.querySelector('.main-nav');
+const menuButton = document.querySelector('.menu-toggle');
+const primaryNav = document.querySelector('.primary-nav');
 
-if (toggle && nav) {
-  const closeMenu = () => {
-    nav.classList.remove('open');
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', 'Open navigation');
+if (menuButton && primaryNav) {
+  const setMenu = (open) => {
+    menuButton.setAttribute('aria-expanded', String(open));
+    menuButton.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+    primaryNav.classList.toggle('open', open);
+    document.body.classList.toggle('menu-open', open);
   };
 
-  toggle.addEventListener('click', () => {
-    const isOpen = nav.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', String(isOpen));
-    toggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+  menuButton.addEventListener('click', () => {
+    setMenu(menuButton.getAttribute('aria-expanded') !== 'true');
   });
 
-  nav.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', closeMenu);
+  primaryNav.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => setMenu(false));
   });
 
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && nav.classList.contains('open')) {
-      closeMenu();
-      toggle.focus();
+    if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+      setMenu(false);
+      menuButton.focus();
     }
   });
 
   document.addEventListener('click', (event) => {
-    if (nav.classList.contains('open') &&
-        !nav.contains(event.target) &&
-        !toggle.contains(event.target)) {
-      closeMenu();
+    if (
+      menuButton.getAttribute('aria-expanded') === 'true' &&
+      !primaryNav.contains(event.target) &&
+      !menuButton.contains(event.target)
+    ) {
+      setMenu(false);
     }
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.matchMedia('(min-width: 821px)').matches) setMenu(false);
   });
 }
 
 const year = document.getElementById('year');
-if (year) year.textContent = new Date().getFullYear();
+if (year) year.textContent = String(new Date().getFullYear());
