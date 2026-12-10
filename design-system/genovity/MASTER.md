@@ -1,7 +1,7 @@
 # Genovity — Master Design System
 
 ## Source of truth and scope
-This system translates the company's public corporate profile and established brand direction into a web UI system. It is an implementation brief informed by the UI/UX Pro Max workflow: product/audience analysis, visual-system definition, responsive and accessibility checks. It is not a claim that the upstream skill's local search script or dataset was executed in this environment.
+This system translates the company's public corporate profile and established brand direction into a web UI system. The UI/UX Pro Max skill's official SKILL.md and bundled product, style, color, typography and landing-pattern datasets were inspected to select the catalog matches documented below. The CLI's local BM25 search command was not executed in this environment.
 
 Primary references:
 - Corporate profile: https://genovity.com/PDF/Genovity-Profile-Overview-for-Website-version-1.0.pdf
@@ -26,6 +26,14 @@ Primary references:
 - Avoid gold/yellow as a brand accent, generic AI gradients, random neon, emoji icons, and invented partner/certification marks.
 - Brand lockup: circular G-inspired emblem + GENOVITY wordmark + GENUINELY INNOVATIVE tagline. Current SVG is a vector redraw guided by the published corporate profile; replace with the original supplied vector master if obtained.
 - Typeface: Akzidenz Light / Akzidenz Bold. The repository currently references this family first, with Helvetica/Arial fallback. Licensed webfont files are not present and must be supplied/cleared before launch; do not silently substitute a Google font and call it brand-compliant.
+
+## UI/UX Pro Max catalog match
+The upstream skill's bundled CSV catalogs were inspected directly:
+- Product match: B2B Service (products.csv row 5) — Accessible & Ethical + Minimalism & Swiss Style; Feature-Rich Showcase pattern; professional blue + neutral grey.
+- Style match: Minimalism & Swiss Style (styles.csv row 1) — grid-based, spacious, high-contrast, low-decoration, visible focus, keyboard support and reduced motion.
+- Accessibility overlay: Accessible & Ethical (styles.csv row 8) — 16px+ body type, visible 3–4px focus ring, semantic HTML, skip links, reduced motion and 44px touch targets.
+- Landing pattern: Hero + Features + CTA (landing.csv row 1) and Feature-Rich Showcase (landing.csv row 31).
+- Brand override: Genovity's existing navy/burgundy palette and Akzidenz type direction take precedence over generic catalog palettes and font recommendations.
 
 ## Visual direction
 - Premium, restrained, editorial B2B technology aesthetic.
