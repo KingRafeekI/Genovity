@@ -41,15 +41,15 @@ The upstream UI/UX Pro Max instructions and catalog data for B2B products, style
 ## Current visual system
 - Maximum content width: 1200px.
 - Fluid page gutters: 22px mobile to 76px desktop.
-- White sticky navigation with restrained hover indicator and one burgundy contact action.
-- White hero with concise positioning and a single navy capability panel; no decorative orbit, glow, noise or floating labels.
+- White glass-effect sticky navigation with restrained hover indicator and navy contact action.
+- Cinematic midnight-blue hero with custom wave artwork, subtle orbital geometry, a high-impact headline and a translucent capability panel. Motion is restrained and disabled for reduced-motion preferences.
 - Company overview with three concise value statements.
-- Navy services section with a simple numbered list.
-- Pale neutral industry section with three consistent editorial columns.
-- Light banking feature with restrained burgundy accent.
-- Product portfolio uses typographic product panels, not fake application screenshots.
+- Deep-blue services section with restrained radial lighting and a simple numbered list.
+- Pale neutral industry section with three custom CSS illustration panels: telecom signal waves, banking architecture geometry and software systems geometry.
+- Dark banking feature with a low-contrast orbital frame and blue-white typography.
+- Product portfolio uses a custom Star-Suite abstract signal/ring composition, not fabricated application screenshots.
 - Process and leadership use simple aligned lists, not decorative cards.
-- Navy contact section and quiet footer.
+- Layered navy contact section with oversized typographic brand motif and deep-space footer.
 - Mobile breakpoints: 980px, 760px and 560px.
 
 ## Accessibility and responsive gates
