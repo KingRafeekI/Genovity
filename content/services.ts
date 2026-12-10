@@ -14,30 +14,6 @@ export const serviceDetails = [
     focus: "A practical extension of your software delivery capability, with scope and ownership agreed before work begins."
   },
   {
-    slug: "banking-technology",
-    title: "Banking technology",
-    shortTitle: "Banking technology",
-    summary: "Software delivery and technology support for banking environments and financial services.",
-    intro: "Genovity's banking technology services focus on software delivery and technology support in banking environments. Work is scoped around the institution's systems, operating context and the specific requirements agreed with its stakeholders.",
-    deliverables: ["Technology and delivery requirement assessment", "Software development support for agreed banking initiatives", "Testing and quality-control activities", "Application implementation support", "Operational and technical handover documentation"],
-    sections: [
-      { title: "Banking technology consulting", body: "The legacy Genovity banking portfolio identifies expert consulting for financial institutions, including digital transformation and solution evaluation.", items: ["Core banking systems", "Customer relationship management", "Payment solutions", "Digital banking"] }
-    ],
-    focus: "Banking work starts with the environment and requirements; specific systems and integrations are confirmed during project scoping."
-  },
-  {
-    slug: "telecom-and-billing",
-    title: "Telecom and billing",
-    shortTitle: "Telecom and billing",
-    summary: "Technology delivery for telecom operators, billing environments and related platforms.",
-    intro: "Genovity supports telecom-focused software and product work, including billing environments and the operational needs around telecom applications. The scope is agreed against the operator's existing platforms and delivery priorities.",
-    deliverables: ["Telecom software development support", "Billing-related application delivery activities", "Software testing and quality control", "Implementation and application support", "Technical coordination and handover"],
-    sections: [
-      { title: "Telecom systems and operational platforms", body: "The original telecom portfolio identifies technology support across business support systems, operations support systems and connected operator platforms.", items: ["Billing and customer relationship management", "Service provisioning and mediation", "eKYC and customer onboarding", "Fraud management and revenue assurance"] }
-    ],
-    focus: "Genovity's Star-Suite product also addresses secure onboarding, automated provisioning and digital identity verification for telecom operators."
-  },
-  {
     slug: "software-testing-and-qc",
     title: "Software testing and QC",
     shortTitle: "Software testing and QC",
