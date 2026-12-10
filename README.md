@@ -1,50 +1,52 @@
-# Genovity Website — Redesign Preview
+# Genovity corporate website
 
-A responsive, dependency-free corporate website redesign. This repository is a preview/development build; it does not modify the production website.
+A new Next.js App Router application for the Genovity corporate website. The project is configured for static export and is not connected to production hosting, DNS, or the live WordPress site.
 
-## Run locally
+## Requirements
 
-```powershell
-cd "C:\Users\Rafeek Sobhy\Downloads\Genovity-Website-Source\genovity-website"
-git pull origin main
-python -m http.server 8080
+- Node.js 20.9 or newer
+- npm
+
+## Install
+
+```bash
+npm install
 ```
 
-Open http://localhost:8080.
+## Development
 
-## Brand
-- Navy: `#062345`
-- Burgundy: `#80283A`
-- Typeface direction: Akzidenz Light / Akzidenz Bold, with Helvetica/Arial fallbacks.
-- Logo: `assets/genovity-mark.svg` is a trace based on the logo image supplied for the project, not the original vector master.
-- Full design rules: `design-system/genovity/MASTER.md`.
+```bash
+npm run dev
+```
 
-## Design approach
-The homepage uses a restrained editorial / Swiss-inspired B2B layout:
-- White canvas, disciplined typography and whitespace.
-- Navy as the primary brand field and burgundy as a focused accent.
-- Simple service and leadership lists rather than repetitive cards.
-- Typographic product panels rather than fabricated product screenshots.
-- No invented testimonials, certifications, partner marks or executive portraits.
-- Responsive navigation, keyboard support, visible focus and reduced-motion support.
+Open http://localhost:3000.
 
-The upstream UI/UX Pro Max instructions and relevant catalog datasets were inspected. Its local BM25 CLI search was not executable in the available environment; no claim is made that the CLI search ran.
+## Static production build
 
-## Content references
-- https://genovity.com/
-- https://genovity.com/about-us/
-- https://genovity.com/management-team/
-- https://genovity.com/genovity-star-suite-products/
-- https://genovity.com/appgen/
-- https://genovity.com/PDF/Genovity-Profile-Overview-for-Website-version-1.0.pdf
+```bash
+npm run build
+```
 
-Some long-form content has been condensed for the homepage. Product details, leadership titles and contact information should be approved by Genovity before production.
+The static export is written to `out/`. The build uses Next.js static export mode (`output: "export"`) and the Next Image component is configured for static export.
 
-## Outstanding production requirements
-- Official vector logo master; current SVG is a trace.
-- Licensed Akzidenz webfont files.
-- Approved product screenshots and executive portraits if desired.
-- Browser visual QA at desktop/tablet/mobile widths.
-- Lighthouse, accessibility, screen-reader and cross-browser testing.
-- Final review of every claim, contact detail, privacy/legal content, analytics and inquiry workflow.
-- Production deployment is not included.
+## Cloudflare Pages
+
+- Framework preset: **Next.js (Static HTML Export)** or **None** if the preset attempts to add a server runtime.
+- Build command: `npm run build`
+- Build output directory: `out`
+- Environment secrets: none required for static pages.
+- If a form endpoint is configured later, set `NEXT_PUBLIC_FORM_ENDPOINT` to its public endpoint. Do not put secret keys in a `NEXT_PUBLIC_` variable.
+
+Do not deploy until the form endpoint, privacy disclosures, original logo assets, content approvals, redirects, and the full definition-of-done checks are complete.
+
+## Analytics
+
+No analytics or tracking scripts are shipped. If analytics is added later, it must be cookieless or introduced only behind an appropriate consent mechanism.
+
+## Brand and content constraints
+
+The fixed Genovity brand palette and typography are documented in `docs/DESIGN.md`. The UI/UX Pro Max raw output is preserved in `docs/design-system-output.md`; the client brief takes precedence over generic recommendations. Open content and launch decisions are tracked in `docs/CONTENT-TODO.md`.
+
+## Current implementation status
+
+The repository is in the foundation phase: Next.js configuration, global tokens, the application layout, a responsive navigation shell, footer, and the initial home hero are present. This is not a finished site. Route content, service/product detail pages, the contact form, privacy policy, blog migration, redirects, sitemap, robots file, and complete accessibility/performance validation remain to be implemented and verified.
