@@ -26,5 +26,5 @@ This list distinguishes implemented fallbacks from decisions or source assets th
 - Retrieve and export the complete old WordPress sitemap. The live sitemap endpoint returned an anti-bot challenge / was inaccessible during this implementation.
 - Test the 32 approved legacy `/service/` demo redirects and four additional exact page redirects already in `public/_redirects`; add the remaining sitemap-dependent product, blog and individual-profile source slugs only after confirming their exact source slugs.
 - `package-lock.json` is committed and CI uses `npm ci` on Node.js 22.
-- Run responsive, keyboard, contrast, broken-link and Lighthouse checks on the generated static export.
+- CI validation passed on 10 December 2026: `npm ci`, ESLint, static production build and `verify:static` (24 required export files found).\n- Complete manual responsive, keyboard, contrast, broken-link, form-delivery and Lighthouse checks on a deployed preview.
 - Confirm Cloudflare Pages project settings and test the deployment on a preview domain before changing production hosting or DNS.
