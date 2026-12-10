@@ -6,7 +6,7 @@ export function Footer() {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div>
-          <BrandMark light />
+          <BrandMark background="dark" />
           <p className="footer-description">Software engineering and delivery from Cairo, Egypt.</p>
         </div>
         <div><h2>Company</h2><Link href="/about/">About</Link><Link href="/team/">Team</Link><Link href="/blog/">Insights</Link></div>
