@@ -13,7 +13,7 @@ Use this checklist for a preview deployment. Do not change production DNS or rep
 
 ## Build and review
 
-- [ ] npm install
+- [ ] npm ci
 - [ ] npm run lint
 - [ ] npm run build
 - [ ] npm run verify:static
