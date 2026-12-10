@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowUpRight, Code2, Network, ShieldCheck } from "lucide-react";
 
 const sectors = [
@@ -11,9 +12,8 @@ export default function HomePage() {
   return (
     <>
       <section className="hero-shell brand-hero">
-        <div className="brand-curve brand-curve-one" aria-hidden="true" />
-        <div className="brand-curve brand-curve-two" aria-hidden="true" />
-        <div className="brand-hero-watermark" aria-hidden="true">G</div>
+        <div className="home-hero-photo" role="img" aria-label="Software professionals collaborating in a modern office" />
+        <div className="home-hero-photo-shade" />
         <div className="container hero-content brand-hero-content">
           <p className="eyebrow"><span className="eyebrow-line" /> GENUINELY INNOVATIVE</p>
           <h1>Technology expertise.<br /><span>Business understanding.</span></h1>
@@ -24,8 +24,8 @@ export default function HomePage() {
           </div>
           <div className="hero-signature"><span>CAIRO, EGYPT</span><i /><span>BANKING TECHNOLOGY</span><i /><span>TELECOMMUNICATIONS</span></div>
         </div>
-        <div className="cinematic-stage" aria-hidden="true"><div className="stage-halo" /><div className="stage-person"><i /><b /><span /></div><div className="stage-platform platform-one" /><div className="stage-platform platform-two" /><div className="stage-platform platform-three" /><span className="stage-label stage-label-one">ENGINEERING</span><span className="stage-label stage-label-two">INDUSTRY EXPERTISE</span><span className="stage-label stage-label-three">DELIVERY</span></div>
-      </section>
+        <div className="home-hero-image-credit">ENGINEERING · CONSULTING · DELIVERY</div>
+            </section>
 
       <section className="home-introduction section section-light">
         <div className="container home-introduction-grid">
@@ -47,8 +47,8 @@ export default function HomePage() {
       <section className="home-star-suite section section-dark">
         <div className="container home-star-suite-grid">
           <div><p className="eyebrow"><span className="section-index">03</span> GENOVITY PRODUCT</p><p className="product-kicker">STAR-SUITE</p><h2>Telecom onboarding and identity capabilities.</h2><p>Secure onboarding, automated provisioning and digital identity verification for telecom operators.</p><Link className="button button-primary" href="/products/star-suite/">Explore Star-Suite <ArrowUpRight size={17} /></Link></div>
-          <div className="star-suite-mark" aria-label="Star-Suite product graphic"><div className="star-suite-swoosh" /><div className="star-suite-orbit" /><div className="star-suite-wordmark"><span>GENOVITY</span><strong>STAR<em>SUITE</em></strong><small>TELECOM BUSINESS PLATFORM</small></div><span className="star-suite-caption caption-identity">IDENTITY</span><span className="star-suite-caption caption-onboarding">ONBOARDING</span><span className="star-suite-caption caption-provisioning">PROVISIONING</span></div>
-        </div>
+          <div className="home-product-photo"><Image src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85" alt="Digital analytics dashboard displayed on a workstation" fill sizes="(max-width: 900px) 100vw, 50vw" unoptimized style={{ objectFit: "cover" }} /></div>
+                </div>
       </section>
 
       <section className="home-capability-note section section-light">
