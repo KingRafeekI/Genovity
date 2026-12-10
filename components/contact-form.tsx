@@ -1,6 +1,7 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { useState } from "react";
+import type { FormEvent } from "react";
 
 const endpoint = process.env.NEXT_PUBLIC_FORM_ENDPOINT;
 const contactEmail = "info@genovity.com";
@@ -94,7 +95,7 @@ export function ContactForm() {
         <textarea id="contact-message" name="message" rows={5} required minLength={10} maxLength={5000} />
       </div>
       <div className="form-field form-field-wide form-consent">
-        <label><input type="checkbox" name="consent" value="yes" required /> I agree to use the information above to respond to this enquiry.</label>
+        <label><input type="checkbox" name="consent" value="yes" required /> I agree to use the information above to respond to this enquiry. Please read the <a href="/privacy/">privacy notice</a>.</label>
       </div>
       <div className="form-field-wide form-submit-row">
         <button className="button button-primary" type="submit" disabled={status === "sending"}>{status === "sending" ? "Preparing…" : endpoint ? "Send enquiry" : "Prepare email"}</button>
