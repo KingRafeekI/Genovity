@@ -24,7 +24,7 @@ This list distinguishes implemented fallbacks from decisions or source assets th
 ## Migration and launch
 
 - Retrieve and export the complete old WordPress sitemap. The live sitemap endpoint could not be retrieved during this implementation because the live host challenged or blocked automated access.
-- Complete and test the 301 redirect map in `docs/REDIRECTS.md`, including the 32 legacy service/demo URL mappings from the original brief. No guessed path mappings are published.
+- Test the 32 approved legacy `/service/` demo redirects and four additional exact page redirects already in `public/_redirects`; add the remaining sitemap-dependent product, blog and individual team profile redirects only after confirming their exact source slugs.
 - Run the repository CI workflow and verify lint + static production build.
 - Generate and commit `package-lock.json` from the intended Node/npm toolchain, then switch CI to `npm ci`.
 - Complete responsive, keyboard, contrast, broken-link and Lighthouse checks on the generated static export.
