@@ -13,7 +13,7 @@ const leaders = [
   { name: "Tarek Hassanein", role: "Founder & Chief Commercial Officer", image: "https://genovity.com/wp-content/uploads/2023/06/Tarek-Hassanein.jpg", bio: "Tarek brings more than 30 years of experience across software development, technical customer support, systems management, IT project management and human resources management." },
   { name: "Magdy Kamal", role: "Founder & Chief Human Resources Officer", image: "https://genovity.com/wp-content/uploads/2023/06/Magdy-Kamal-360x360.jpg", bio: "Magdy brings practical experience in software engineering, project management and technology solutions implementation across telecom, banking, higher education and government." },
   { name: "George Sabri", role: "Founder & Chief Technology Officer", image: "https://genovity.com/wp-content/uploads/2023/06/George-Sabri-360x360.jpg", bio: "George brings experience in software engineering, project management and technology solutions implementation across complex industry environments." },
-  { name: "Hani Farahat", role: "Founder & Director of Professional Development", image: "https://genovity.com/wp-content/uploads/2023/06/Screenshot-35-360x360.png", bio: "Hani has more than 20 years of experience in information and communication technology, focused on the telecommunications industry." },
+  { name: "Hani Farahat", role: "Founder & Director of Product Development", image: "https://genovity.com/wp-content/uploads/2023/06/Screenshot-35-360x360.png", bio: "Hani has more than 20 years of experience in information and communication technology, focused on the telecommunications industry." },
 ];
 
 export default function TeamPage() {
