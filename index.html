@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="topline"><div class="container topbar"><span>Software products · Specialized services · Global delivery</span><a href="mailto:info@genovity.com">info@genovity.com <span aria-hidden="true">↗</span></a></div></div>
   <header class="site-header">
     <div class="container nav-wrap">
@@ -20,8 +21,8 @@
         <span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span>
         <span class="brand-name">GENOVITY<small>GENUINELY INNOVATIVE</small></span>
       </a>
-      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
-      <nav class="main-nav" aria-label="Main navigation">
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span></button>
+      <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
         <a href="#home" class="active">Home</a>
         <a href="#about">About Us</a>
         <div class="nav-group"><a href="#services">Services <span>⌄</span></a>
@@ -36,7 +37,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero" id="home">
       <div class="hero-grid"></div>
       <div class="container hero-inner">
@@ -117,7 +118,7 @@
       <article><div class="avatar avatar-five">HF</div><h3>Hani Farahat</h3><p>Founder & DPD</p><span>Information & Communication Technology · Telecom</span></article>
     </div><p class="team-note">Leadership names and titles are based on the public Genovity website. Portrait photography and extended biographies should be replaced with the official approved assets and copy.</p></div></section>
 
-    <section class="cta" id="contact"><div class="container cta-inner"><div><p class="eyebrow light"><span></span> LET'S WORK TOGETHER</p><h2>Now to start your<br><em>strategic partnership journey.</em></h2><p>Find out how Genovity can boost your business.</p></div><a class="button button-burgundy" href="mailto:info@genovity.com?subject=Genovity%20Business%20Inquiry">Get in touch <b>↗</b></a></div></section>
+    <section class="cta" id="contact"><div class="container cta-inner"><div><p class="eyebrow light"><span></span> LET'S WORK TOGETHER</p><h2>Ready to start your<br><em>strategic partnership journey?</em></h2><p>Find out how Genovity can boost your business.</p></div><a class="button button-burgundy" href="mailto:info@genovity.com?subject=Genovity%20Business%20Inquiry">Get in touch <b>↗</b></a></div></section>
   </main>
 
   <footer class="footer"><div class="container footer-main"><div><a class="brand footer-brand" href="#home"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name">GENOVITY<small>GENUINELY INNOVATIVE</small></span></a><p>Your strategic partner for software products and services.</p></div><div><h4>Explore</h4><a href="#about">About Us</a><a href="#services">Services</a><a href="#products">Products</a><a href="#team">Management Team</a></div><div><h4>Contact</h4><a href="mailto:info@genovity.com">info@genovity.com</a><a href="tel:+201002233513">+20 100 223 3513</a><p>Building 225 – 6th Touristic Zone<br>6th of October City – Cairo – Egypt</p></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Genovity. All rights reserved.</span><span>GENUINELY INNOVATIVE</span></div></footer>
