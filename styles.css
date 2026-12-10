@@ -43,3 +43,13 @@ h1,h2{letter-spacing:-.035em}
 .orbit{border-color:#ffffff22}
 .orbit-one{border-color:#80283a55}
 .product-card:hover{box-shadow:none}
+
+/* UI/UX Pro Max accessibility refinements: readable supporting copy and touch targets */
+.section-aside,.service-row p,.sector-card>p:not(.card-index),.feature-grid>div+div p,
+.product-card>p,.belief-intro,.steps p{font-size:14px}
+.belief-list p,.footer-main>div:not(:first-child)>a,.footer-main>div:not(:first-child)>p,
+.team-grid article>span{font-size:13px}
+.main-nav>a,.nav-group>a{min-height:44px}
+.button,.nav-contact{min-height:44px;align-items:center}
+.service-row>a{width:44px;height:44px}
+:focus-visible{outline:3px solid #d99aa6;outline-offset:3px}
