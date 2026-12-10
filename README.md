@@ -14,9 +14,9 @@ Then visit `http://localhost:8080`.
 ## Brand system
 - Navy: `#062345`
 - Burgundy: `#80283A`
-- Display: Manrope (temporary web fallback)
-- Body: DM Sans (temporary web fallback)
-- Official Akzidenz font files and official logo artwork should replace the temporary font and text lockup when supplied/accessible.
+- Display and body: Akzidenz Light / Akzidenz Bold family first, with system fallbacks. Licensed webfont files are not currently in the repository.
+- Logo: assets/genovity-mark.svg, a vector redraw based on the published Genovity corporate profile; replace with the original brand-master vector when available.
+- Design system: design-system/genovity/MASTER.md.
 
 ## UI/UX approach
 The design applies the UI UX Pro Max methodology at the design-decision level:
@@ -40,7 +40,7 @@ This is an initial working build, not a verified pixel-perfect reproduction of e
 The live site currently presents a browser verification challenge to automated inspection. Therefore:
 1. The current header navigation is a clean proposed information architecture, not guaranteed to match every existing dropdown label/order exactly.
 2. Some explanatory text is condensed for the redesign; confirm all approved source copy before launch.
-3. Official Genovity logo files, executive portraits, product imagery, partner logos, testimonials, certificates, and any approved fonts must be added from company-owned assets. The current logo lockup and abstract product illustrations are temporary design placeholders and must not be treated as official artwork.
+3. Official Genovity logo files, executive portraits, product imagery, partner logos, testimonials, certificates, and any approved fonts must be added from company-owned assets. The logo SVG is a vector redraw guided by the public corporate profile, not the original source artwork. Product illustrations and executive initials remain placeholders until approved assets are supplied.
 4. Validate all URLs, phone numbers, legal notices, contact forms, analytics, SEO metadata and accessibility before production deployment.
 5. No production website has been modified or published by this repository.
 
