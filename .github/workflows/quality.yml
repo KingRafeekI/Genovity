@@ -7,7 +7,7 @@ on:
     branches: [main]
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   build:
@@ -22,15 +22,7 @@ jobs:
         with:
           node-version: 22
       - name: Install dependencies
-        run: npm install --no-audit --no-fund
-      - name: Commit generated lockfile to the PR branch
-        if: github.event_name == 'pull_request'
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add package-lock.json
-          git commit -m 'chore: add npm lockfile' || exit 0
-          git push origin "HEAD:${GITHUB_HEAD_REF}"
+        run: npm ci --no-audit --no-fund
       - name: Lint
         run: npm run lint
       - name: Build static website
