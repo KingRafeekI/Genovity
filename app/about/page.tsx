@@ -9,11 +9,11 @@ export const metadata = {
 };
 
 const values = [
-  { title: "Innovation", note: "We foster creative thinking and explore new ideas to deliver value and drive continuous progress.", image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85" },
-  { title: "Passion", note: "We bring genuine enthusiasm to technology, excellence and our clients’ success.", image: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85" },
+  { title: "Innovation", note: "We foster creative thinking and explore new ideas to deliver value and drive continuous progress.", image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=85" },
+  { title: "Passion", note: "We bring genuine enthusiasm to technology, excellence and our clients’ success.", image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85" },
   { title: "Ownership", note: "We take responsibility for our work, actions and outcomes, and remain accountable as a team.", image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85" },
   { title: "Continuous Improvement", note: "We keep learning, refining our work and looking for better ways to deliver.", image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85" },
-  { title: "Integrity", note: "We act with honesty, transparency and ethical standards in every interaction.", image: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85" },
+  { title: "Integrity", note: "We act with honesty, transparency and ethical standards in every interaction.", image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=85" },
   { title: "Teamwork", note: "We collaborate in a supportive environment that values different viewpoints.", image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=85" },
   { title: "Care", note: "We put clients, employees and partners first through support and lasting relationships.", image: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85" },
 ];
@@ -38,13 +38,13 @@ export default function AboutPage() {
             <h2 id="mission-title">Make technology work meaningfully for the people and businesses it serves.</h2>
             <p>To deliver innovative technologies, industry-focused expert consulting and genuine support services that enable our clients to achieve their mission. Our goal is always to sustain the satisfaction of our clients, employees and shareholders.</p>
           </div>
-          <div className="about-photo-panel"><Image src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1500&q=88" alt="Contemporary workplace architecture and natural light" fill sizes="(max-width: 900px) 100vw, 50vw" unoptimized style={{objectFit:"cover"}} /></div>
+          <div className="about-photo-panel"><Image src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1500&q=88" alt="Contemporary workplace architecture and natural light" fill sizes="(max-width: 900px) 100vw, 50vw" unoptimized style={{objectFit:"cover"}} /></div>
         </div>
       </section>
 
       <section className="purpose-section vision-section section">
         <div className="container purpose-grid purpose-grid-reverse">
-          <div className="about-photo-panel"><Image src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1500&q=88" alt="Modern office architecture with glass and daylight" fill sizes="(max-width: 900px) 100vw, 50vw" unoptimized style={{objectFit:"cover"}} /></div>
+          <div className="about-photo-panel"><Image src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1500&q=88" alt="Modern office architecture with glass and daylight" fill sizes="(max-width: 900px) 100vw, 50vw" unoptimized style={{objectFit:"cover"}} /></div>
           <div className="purpose-copy">
             <p className="eyebrow">02 / OUR VISION</p>
             <h2>To be a trusted technology name with a positive regional impact.</h2>
@@ -59,7 +59,7 @@ export default function AboutPage() {
           <div className="values-grid">
             {values.map((value, index) => (
               <article className="value-item" key={value.title}>
-                <div className="value-graphic"><Image src={value.image} alt={value.title + " in a professional workplace"} fill sizes="(max-width: 700px) 100vw, 30vw" unoptimized style={{objectFit:"cover"}} /></div>
+                <div className="value-graphic"><Image src={value.image} alt={value.title + " — abstract technology or architectural detail"} fill sizes="(max-width: 700px) 100vw, 30vw" unoptimized style={{objectFit:"cover"}} /></div>
                 <span className="value-index">0{index + 1}</span>
                 <h3>{value.title}</h3><p>{value.note}</p>
               </article>
