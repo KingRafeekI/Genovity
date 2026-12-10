@@ -1,6 +1,6 @@
 # Genovity Design System
 
-**Status:** Section 2 design-system proposal — awaiting client approval.  
+**Status:** Approved design system.  
 **Source:** UI/UX Pro Max CLI output generated for the exact query `corporate software services company, offshore engineering, banking and telecom, dark premium B2B`, project `Genovity`.  
 **Precedence:** The client-supplied build brief Sections 3–5 override generic skill recommendations wherever they conflict.
 
