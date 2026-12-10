@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
+import { BrandMark } from "@/components/brand-mark";
 
 const links = [
   { href: "/services/", label: "Services" },
@@ -35,37 +36,17 @@ export function Header() {
   return (
     <header className={`site-header${scrolled ? " is-scrolled" : ""}`}>
       <div className="header-inner container">
-        <Link className="wordmark" href="/" aria-label="Genovity home">
-          GENOVITY
-          <span>GENUINELY INNOVATIVE</span>
-        </Link>
+        <BrandMark />
         <nav className="desktop-nav" aria-label="Main navigation">
-          {links.map((link) => (
-            <Link key={link.href} href={link.href}>{link.label}</Link>
-          ))}
+          {links.map((link) => <Link key={link.href} href={link.href}>{link.label}</Link>)}
           <Link className="button button-primary header-cta" href="/contact/">Book a call</Link>
         </nav>
-        <button
-          className="menu-toggle"
-          type="button"
-          aria-label={open ? "Close navigation" : "Open navigation"}
-          aria-expanded={open}
-          aria-controls="mobile-navigation"
-          onClick={() => setOpen((value) => !value)}
-        >
+        <button className="menu-toggle" type="button" aria-label={open ? "Close navigation" : "Open navigation"} aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen((value) => !value)}>
           {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
       </div>
-      <nav
-        id="mobile-navigation"
-        className={`mobile-nav${open ? " is-open" : ""}`}
-        aria-label="Mobile navigation"
-        aria-hidden={!open}
-        inert={!open}
-      >
-        {links.map((link) => (
-          <Link key={link.href} href={link.href} onClick={() => setOpen(false)}>{link.label}</Link>
-        ))}
+      <nav id="mobile-navigation" className={`mobile-nav${open ? " is-open" : ""}`} aria-label="Mobile navigation" aria-hidden={!open} inert={!open}>
+        {links.map((link) => <Link key={link.href} href={link.href} onClick={() => setOpen(false)}>{link.label}</Link>)}
         <a href="tel:+20238251849">+202 38 25 18 49</a>
         <Link className="button button-primary" href="/contact/" onClick={() => setOpen(false)}>Book a call</Link>
       </nav>
