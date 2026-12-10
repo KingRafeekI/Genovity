@@ -15,7 +15,7 @@ Then visit `http://localhost:8080`.
 - Navy: `#062345`
 - Burgundy: `#80283A`
 - Display and body: Akzidenz Light / Akzidenz Bold family first, with system fallbacks. Licensed webfont files are not currently in the repository.
-- Logo: assets/genovity-mark.svg, a vector redraw based on the published Genovity corporate profile; replace with the original brand-master vector when available.
+- Logo emblem: assets/genovity-mark.svg, traced from the original Genovity logo image supplied by the company contact in this project. The original supplied image remains the visual source of truth; verify the trace against the master artwork before production.
 - Design system: design-system/genovity/MASTER.md.
 
 ## UI/UX approach
