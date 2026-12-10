@@ -8,13 +8,13 @@ export const metadata = {
 };
 
 const values = [
-  { title: "Innovation", note: "Ideas connected to possibility.", type: "innovation" },
-  { title: "Passion", note: "Energy behind meaningful work.", type: "passion" },
-  { title: "Ownership", note: "Responsibility from start to finish.", type: "ownership" },
-  { title: "Continuous Improvement", note: "Progress through every iteration.", type: "improvement" },
-  { title: "Integrity", note: "A steady standard in every decision.", type: "integrity" },
-  { title: "Teamwork", note: "Different strengths, shared direction.", type: "teamwork" },
-  { title: "Care", note: "Helping people and ideas grow.", type: "care" },
+  { title: "Innovation", note: "We foster creative thinking and explore new ideas to deliver value and drive continuous progress.", type: "innovation" },
+  { title: "Passion", note: "We bring genuine enthusiasm to technology, excellence and our clients’ success.", type: "passion" },
+  { title: "Ownership", note: "We take responsibility for our work, actions and outcomes, and remain accountable as a team.", type: "ownership" },
+  { title: "Continuous Improvement", note: "We keep learning, refining our work and looking for better ways to deliver.", type: "improvement" },
+  { title: "Integrity", note: "We act with honesty, transparency and ethical standards in every interaction.", type: "integrity" },
+  { title: "Teamwork", note: "We collaborate in a supportive environment that values different viewpoints.", type: "teamwork" },
+  { title: "Care", note: "We put clients, employees and partners first through support and lasting relationships.", type: "care" },
 ];
 
 function ValueGraphic({ type }: { type: string }) {
