@@ -1,26 +1,77 @@
 # Legacy URL redirects
 
-**Status: not yet safe to publish.**
+**Status:** 32 approved legacy `/service/` demo redirects and four additional exact page redirects are implemented in `public/_redirects`. Full WordPress migration sign-off is still pending the original sitemap/crawl.
 
-The production migration requires a complete inventory of the old WordPress URLs before any path-level redirects are authored. The former sitemap URL, `https://genovity.com/sitemap_index.xml`, could not be retrieved during this implementation because the live host returned an anti-bot challenge / inaccessible response to the available fetchers. The sitemap inventory and the 32 legacy service/demo URL mappings from the original migration brief must be reconciled against the actual live URL list before deployment.
+## Implemented exact redirects
 
-## Redirect policy
+The following 32 `/service/` source paths are mapped exactly as specified in the migration brief:
+
+| Legacy source | Destination |
+|---|---|
+| `/service/` | `/services/` |
+| `/service/digital-marketing/` | `/services/` |
+| `/service/content-marketing/` | `/services/` |
+| `/service/seo-marketing/` | `/services/` |
+| `/service/chart-management/` | `/services/` |
+| `/service/seo-optimization/` | `/services/` |
+| `/service/market-research/` | `/services/` |
+| `/service/business-growth/` | `/services/` |
+| `/service/leadership-work/` | `/services/` |
+| `/service/startup-business/` | `/services/` |
+| `/service/success-fullfill/` | `/services/` |
+| `/service/social-media-marketing/` | `/services/` |
+| `/service/search-engine-optimization/` | `/services/` |
+| `/service/ppc-advertising/` | `/services/` |
+| `/service/user-lifecycle-management/` | `/services/telecom-and-billing/` |
+| `/service/compliance-and-auditing/` | `/services/banking-technology/` |
+| `/service/integration-capabilities/` | `/services/banking-technology/` |
+| `/service/core-banking-systems/` | `/services/banking-technology/` |
+| `/service/payment-solutions/` | `/services/banking-technology/` |
+| `/service/digital-banking/` | `/services/banking-technology/` |
+| `/service/banking-technology-consulting-value-proposition/` | `/services/banking-technology/` |
+| `/service/customer-relationship-management-crm/` | `/services/banking-technology/` |
+| `/service/on-track-expert-services-for-telco-industry/` | `/services/telecom-and-billing/` |
+| `/service/star-suite-products-for-telco-industry/` | `/products/star-suite/` |
+| `/service/reporting/` | `/products/star-suite/` |
+| `/service/scalability-and-flexibility/` | `/services/offshore-software-development/` |
+| `/service/automation-and-orchestration/` | `/services/offshore-software-development/` |
+| `/service/apps-development/` | `/services/offshore-software-development/` |
+| `/service/web-development/` | `/services/offshore-software-development/` |
+| `/service/retesting/` | `/services/software-testing-and-qc/` |
+| `/service/egypt-advantages-outsourcing-readiness/` | `/about/#cairo` |
+| `/service/reduce-development-costs-with-star-framework/` | `/products/` |
+
+Additional exact page redirects:
+
+| Legacy source | Destination |
+|---|---|
+| `/about-us/` | `/about/` |
+| `/management-team/` | `/team/` |
+| `/compnay-profile/` | `/contact/` |
+| `/privacy-policy/` | `/privacy/` |
+
+The Cairo redirect target uses the `#cairo` anchor on the About page.
+
+## Paths intentionally remaining 404
+
+These paths were specified as unavailable and must not be redirected to invented content:
+
+- `/careers/`
+- `/case-studies/`
+- `/pricing/`
+- `/ar/`
+
+## Remaining sitemap-dependent mappings
+
+The original migration brief also calls for redirects for the Star-Suite product page, Express Development Platforms, D2k2Ang, AppGen, the old blog posts, five individual team profiles, and the old banking / telco / offshore / testing / support / implementation / localization / offshore-centre-management pages.
+
+Their exact source slugs must be confirmed from the live WordPress sitemap or crawl before adding rules. The live `https://genovity.com/sitemap_index.xml` endpoint returned an anti-bot challenge / was inaccessible to the available fetchers during this implementation. Do not guess source slugs.
+
+## Host and path policy
 
 - Canonical host: `https://genovity.com` (apex, HTTPS).
 - Canonical path style: trailing slash.
 - Enforce HTTP → HTTPS and www → apex at the hosting / edge layer.
-- Redirect each verified old URL directly to its final destination; do not create chains.
-- Do not redirect retired or unapproved sections to unrelated pages.
-- `/careers/`, `/case-studies/`, `/pricing/` and `/ar/` remain 404 unless Genovity explicitly approves replacement content.
-- Do not implement WordPress redirects inside the new Next.js static export.
-
-## Required before launch
-
-1. Export the full old sitemap and crawl the live WordPress site for canonical URLs.
-2. Reconcile all old page, post, service and demo URLs with the new route inventory.
-3. Confirm each destination with the content owner.
-4. Add one-hop 301 rules to the selected hosting / edge configuration.
-5. Test every source URL for the expected status and final destination; verify no loops, chains or redirect-to-404 cases.
-6. Keep a dated copy of the source URL inventory and test results with this document.
-
-No guessed path mappings are included in this file. This is intentional: an invented redirect map can silently discard search visibility and visitor journeys.
+- Every legacy path must redirect directly to its final destination (one hop; no chains).
+- These path rules are stored in Cloudflare Pages `public/_redirects`; host-level canonicalization must be configured separately in the Cloudflare dashboard.
+- Test all source URLs against the deployed preview and confirm the expected status and final destination before switching production traffic.
