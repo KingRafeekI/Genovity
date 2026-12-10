@@ -10,7 +10,7 @@ A Next.js App Router corporate website for Genovity, configured for static expor
 ## Install and run locally
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -38,7 +38,7 @@ The current contact form has a no-backend fallback: it validates the fields and 
 
 ## Quality checks
 
-A GitHub Actions workflow is configured to run ESLint and the static production build for pushes and pull requests to `main`. The repository currently does not include a generated `package-lock.json`; create and commit one with the intended Node/npm toolchain before treating dependency installation as reproducible. CI currently uses `npm install` until that lockfile is committed. The `verify:static` command checks the exported routes, metadata files, redirects, headers and both logo assets.
+A GitHub Actions workflow is configured to run ESLint and the static production build for pushes and pull requests to `main`. A generated `package-lock.json` is committed. CI uses `npm ci` on Node.js 22 for reproducible installs. The `verify:static` command checks the exported routes, metadata files, redirects, headers and both logo assets.
 
 ## Brand and content constraints
 
