@@ -37,7 +37,7 @@ The current contact form has a no-backend fallback: it validates the fields and 
 
 ## Quality checks
 
-A GitHub Actions workflow runs ESLint and the static production build for pushes and pull requests to `main`. The repository currently does not include a generated `package-lock.json`; create and commit one with the intended Node/npm toolchain before treating dependency installation as reproducible. CI uses `npm install` until that lockfile is committed.
+A GitHub Actions workflow is configured to run ESLint and the static production build for pushes and pull requests to `main`. The repository currently does not include a generated `package-lock.json`; create and commit one with the intended Node/npm toolchain before treating dependency installation as reproducible. CI uses `npm install` until that lockfile is committed.
 
 ## Brand and content constraints
 
@@ -45,7 +45,7 @@ A GitHub Actions workflow runs ESLint and the static production build for pushes
 - The UI/UX Pro Max raw output is preserved in `docs/design-system-output.md`; the client brief takes precedence over generic recommendations.
 - Original dark/light Genovity logo assets are still required. The header/footer currently use a temporary text lockup. See `public/brand/README.md`.
 - Content approvals and launch dependencies are tracked in `docs/CONTENT-TODO.md`.
-- The old WordPress URL inventory and redirect map are tracked in `docs/REDIRECTS.md`.
+- The 32 approved legacy `/service/` demo redirects and four additional exact page redirects are in `public/_redirects`; remaining old WordPress paths are tracked in `docs/REDIRECTS.md`.
 
 ## Current implementation
 
