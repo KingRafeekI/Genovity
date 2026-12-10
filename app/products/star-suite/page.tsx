@@ -60,6 +60,12 @@ export default function StarSuitePage() {
           </div>
         </div>
       </section>
+      <section className="section section-dark starsuite-platform-layer">
+        <div className="container starsuite-platform-layout">
+          <div><p className="eyebrow">PLATFORM-WIDE CAPABILITIES</p><h2>Automation and cross-technology tools.</h2></div>
+          <div><p>Genovity's current company profile also describes the Star-Suite platform as including Robotic Process Automation (RPA) and cross-technology tools alongside CRM and eKYC applications. The exact tool catalogue and integrations should be scoped to each operator environment.</p><p>For RPA and eKYC programmes, Genovity describes a Digitalisation to Optimisation (D2O™) implementation cycle, extending from initial digitisation through optimisation.</p><Link className="text-link text-link-light" href="/services/on-track-telco/">Explore On-Track telecom services <ArrowUpRight size={17}/></Link></div>
+        </div>
+      </section>
       <section className="contact-band"><div className="container contact-band-inner"><div><p className="eyebrow">NEXT STEP</p><h2>Explore the right Star-Suite configuration.</h2><p>Discuss your operating environment, integrations and requirements with Genovity.</p></div><Link className="button button-light" href="/contact/">Contact Genovity <ArrowUpRight size={17} aria-hidden="true" /></Link></div></section>
     </>
   );
