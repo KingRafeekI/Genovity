@@ -20,6 +20,7 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://genovity.com"),
+  alternates: { canonical: "/" },
   title: {
     default: "Genovity | Offshore Software Engineering",
     template: "%s | Genovity",
