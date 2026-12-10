@@ -21,6 +21,7 @@ Open http://localhost:3000.
 ```bash
 npm run lint
 npm run build
+npm run verify:static
 ```
 
 The static export is written to `out/`. The application uses Next.js static export mode (`output: "export"`), trailing-slash routes and unoptimized Next Image configuration for static hosting.
@@ -37,13 +38,13 @@ The current contact form has a no-backend fallback: it validates the fields and 
 
 ## Quality checks
 
-A GitHub Actions workflow is configured to run ESLint and the static production build for pushes and pull requests to `main`. The repository currently does not include a generated `package-lock.json`; create and commit one with the intended Node/npm toolchain before treating dependency installation as reproducible. CI uses `npm install` until that lockfile is committed.
+A GitHub Actions workflow is configured to run ESLint and the static production build for pushes and pull requests to `main`. The repository currently does not include a generated `package-lock.json`; create and commit one with the intended Node/npm toolchain before treating dependency installation as reproducible. CI currently uses `npm install` until that lockfile is committed. The `verify:static` command checks the exported routes, metadata files, redirects, headers and both logo assets.
 
 ## Brand and content constraints
 
 - Fixed colours and typography are documented in `docs/DESIGN.md`.
 - The UI/UX Pro Max raw output is preserved in `docs/design-system-output.md`; the client brief takes precedence over generic recommendations.
-- Original dark/light Genovity logo assets are still required. The header/footer currently use a temporary text lockup. See `public/brand/README.md`.
+- The header and footer now use the official horizontal dark/light logo variants extracted as vector artwork from the supplied Genovity Brand Guide. See `public/brand/README.md`.
 - Content approvals and launch dependencies are tracked in `docs/CONTENT-TODO.md`.
 - The 32 approved legacy `/service/` demo redirects and four additional exact page redirects are in `public/_redirects`; remaining old WordPress paths are tracked in `docs/REDIRECTS.md`.
 
@@ -53,4 +54,4 @@ Implemented routes include the homepage, service index and eight service detail 
 
 ## Production status
 
-The project is **not yet cleared for production launch**. The original logo assets, verified archived blog body, old-site URL inventory/301 rules, package lockfile and real build/accessibility/performance validation remain launch gates. Do not replace the current WordPress site or change DNS until those items are closed and a preview deployment is accepted.
+The project is **not yet cleared for production launch**. The verified archived blog body, remaining sitemap-dependent old-site URL redirects, package lockfile and manual browser/accessibility/performance validation remain launch gates. Do not replace the current WordPress site or change DNS until those items are closed and a preview deployment is accepted.
