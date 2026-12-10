@@ -2,7 +2,7 @@
 
 This list contains only facts, assets, or decisions not confirmed in the supplied build brief.
 
-- Supply the two original 607×160 logo files (dark-background and light-background versions) and confirm their canonical filenames. The current header/footer use a temporary text lockup; no logo has been redrawn or fabricated.
+- Supply the two original 607×160 logo files (dark-background and light-background versions) and confirm their canonical filenames. The current header/footer use a temporary text lockup. The existing `assets/genovity-mark.svg` is not approved as an original master and is not used as the site logo.
 - Supply real team portraits and written consent for publication, if portraits are wanted.
 - Supply a public contact email address, if one should appear on the site.
 - Supply the production form endpoint for `NEXT_PUBLIC_FORM_ENDPOINT`; the form must not be considered production-ready until it is wired and tested.
