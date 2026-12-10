@@ -22,22 +22,22 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://genovity.com"),
   alternates: { canonical: "/" },
   title: {
-    default: "Genovity | Offshore Software Engineering",
+    default: "Genovity | Banking Technology, Telecom & Software Solutions",
     template: "%s | Genovity",
   },
   description:
-    "Genovity builds, tests and supports software for banking, telecom and product companies. Delivery from Cairo, Egypt.",
+    "Genovity combines software engineering services, banking technology and telecom-focused solutions for organisations. Based in Cairo, Egypt.",
   applicationName: "Genovity",
   openGraph: {
     type: "website",
     siteName: "Genovity",
-    title: "Genovity | Offshore Software Engineering",
-    description: "Software engineering and delivery from Cairo, Egypt for banking, telecom and product companies.",
+    title: "Genovity | Banking Technology, Telecom & Software Solutions",
+    description: "Software engineering services, banking technology and telecom-focused solutions from Cairo, Egypt.",
     url: "https://genovity.com/",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Genovity | Offshore Software Engineering",
+    title: "Genovity | Banking Technology, Telecom & Software Solutions",
     description: "Software engineering and delivery from Cairo, Egypt for banking, telecom and product companies.",
   },
   robots: { index: true, follow: true },
