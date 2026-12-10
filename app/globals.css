@@ -723,3 +723,40 @@ a:focus-visible,button:focus-visible{outline-offset:4px}
 .about-export-layout h2{max-width:620px}
 @media(max-width:900px){.product-family-layout,.express-platform-layout,.about-ecosystem-layout,.about-export-layout{grid-template-columns:1fr}.product-family-image{min-height:300px}.express-platform-photo{min-height:320px}.starsuite-module{grid-template-columns:1fr}.starsuite-module.is-reversed .starsuite-module-image{order:0}.starsuite-module-image{min-height:280px}}
 @media(max-width:600px){.product-family-row{grid-template-columns:42px 1fr 36px;gap:.75rem}.product-family-row h3{font-size:1.2rem}.product-family-row p{font-size:.88rem}.starsuite-module-copy ul{grid-template-columns:1fr}.starsuite-module-image{min-height:230px}}
+
+
+.team-person-link,.contact-booking-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--color-burgundy-deep);font-size:.82rem;font-weight:700;text-decoration:none;transition:gap .2s ease,color .2s ease}
+.team-person-link:hover,.contact-booking-link:hover{gap:.7rem;color:var(--color-burgundy)}
+.contact-booking-link{margin-top:1rem}
+.appgen-promo-layout{display:flex;align-items:center;justify-content:space-between;gap:3rem}
+.appgen-promo-layout>div{max-width:720px}
+.appgen-promo-layout h2{margin:0;color:var(--color-navy);font:600 clamp(2rem,4vw,3.6rem)/1.08 var(--font-display)}
+.appgen-promo-layout p:not(.eyebrow){color:var(--color-text-light-muted)}
+.appgen-layout,.express-detail-layout,.express-framework-layout,.ontrack-intro,.ontrack-delivery,.banking-solutions-layout,.banking-framework-layout{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:start}
+.appgen-layout h2,.express-detail-layout h2,.express-framework-layout h2,.ontrack-intro h2,.ontrack-delivery h2,.banking-solutions-layout h2,.banking-framework-layout h2{margin:0;color:var(--color-navy);font:600 clamp(2.2rem,4.2vw,3.8rem)/1.08 var(--font-display);letter-spacing:-.04em}
+.appgen-layout>div>p:not(.eyebrow),.express-detail-layout>div>p:not(.eyebrow),.express-framework-layout>div>p:not(.eyebrow),.ontrack-intro>div>p:not(.eyebrow),.ontrack-delivery>div>p:not(.eyebrow),.banking-solutions-layout>div>p:not(.eyebrow),.banking-framework-layout>div>p:not(.eyebrow){color:var(--color-text-light-muted)}
+.appgen-capabilities{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+.appgen-capabilities article{padding:1.2rem 0;border-top:1px solid #c7cfd8}
+.appgen-capabilities span,.express-stage-list span,.ontrack-capabilities span,.banking-solutions-layout li span{color:var(--color-burgundy);font-size:.75rem;font-weight:700;letter-spacing:.15em}
+.appgen-capabilities h3{margin:.6rem 0;color:var(--color-navy);font:600 1.2rem var(--font-display)}
+.appgen-capabilities p{color:var(--color-text-light-muted);font-size:.9rem}
+.express-stage-list,.banking-solutions-layout ol{margin:0;padding:0;list-style:none;border-top:1px solid #c7cfd8}
+.express-stage-list li,.banking-solutions-layout li{display:flex;align-items:center;gap:1.2rem;padding:1.1rem 0;border-bottom:1px solid #c7cfd8}
+.express-stage-list strong,.banking-solutions-layout li strong{color:var(--color-navy)}
+.express-framework-layout,.banking-framework-layout{align-items:center}
+.express-framework-layout h2,.banking-framework-layout h2{color:white}
+.express-framework-layout>div>p:not(.eyebrow),.banking-framework-layout>div>p:not(.eyebrow){color:var(--color-text-dark-muted)}
+.ontrack-capabilities{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4rem;margin-top:4rem}
+.ontrack-capabilities article{padding-top:1.2rem;border-top:1px solid #c7cfd8}
+.ontrack-capabilities h3,.ontrack-delivery h3{margin:.7rem 0;color:var(--color-navy);font:600 1.25rem var(--font-display)}
+.ontrack-capabilities p{color:var(--color-text-light-muted)}
+.ontrack-delivery h2{color:white}
+.ontrack-delivery h3{color:#fff}
+.ontrack-delivery>div>p:not(.eyebrow){color:var(--color-text-dark-muted)}
+.blog-archive-item{max-width:860px}
+.blog-archive-item h3{margin:2rem 0 .6rem;color:var(--color-navy);font:600 1.35rem var(--font-display)}
+.blog-archive-item ol{padding-left:1.3rem;color:var(--color-text-light-muted)}
+.blog-archive-item li{padding:.35rem 0}
+.blog-source-note{margin-top:2rem;padding-top:1rem;border-top:1px solid #c7cfd8;color:var(--color-text-light-muted);font-size:.82rem}
+@media(max-width:900px){.appgen-promo-layout{align-items:flex-start;flex-direction:column}.appgen-layout,.express-detail-layout,.express-framework-layout,.ontrack-intro,.ontrack-delivery,.banking-solutions-layout,.banking-framework-layout{grid-template-columns:1fr}.ontrack-capabilities{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.appgen-capabilities,.ontrack-capabilities{grid-template-columns:1fr}}
