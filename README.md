@@ -7,7 +7,16 @@ A Next.js App Router corporate website for Genovity, configured for static expor
 - Node.js 20.9 or newer (CI currently uses Node.js 22)
 - npm
 
-## Install and run locally
+## One-click local preview (Windows)
+
+1. Clone the repository once, or synchronize your existing clean local clone.
+2. Double-click `START-GENOVITY-PREVIEW.cmd` in the project folder.
+3. The launcher syncs the latest `main` branch, checks dependencies, starts the Next.js development server and opens http://localhost:3000.
+4. Keep the separate server window open while previewing. Close it or press Ctrl+C in that window to stop.
+
+The launcher uses a safe fast-forward pull; if the local folder has uncommitted changes or diverged history, it stops rather than overwriting local work.
+
+To run manually:
 
 ```bash
 npm ci
