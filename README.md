@@ -1,53 +1,48 @@
-# Genovity Website — New Build
+# Genovity Website — Redesign Preview
 
-A responsive, dependency-free website foundation built from scratch using publicly indexed Genovity website content and the company's established brand direction.
+A responsive, dependency-free redesign of the Genovity corporate website. This repository is a preview/development build; it does not modify the production website.
 
 ## Run locally
-Open `index.html` in a browser. For a local development server:
 
-```bash
+```powershell
+cd "C:\Users\Rafeek Sobhy\Downloads\Genovity-Website-Source\genovity-website"
+git pull origin main
 python -m http.server 8080
 ```
 
-Then visit `http://localhost:8080`.
+Open http://localhost:8080.
 
-## Brand system
+## Brand
 - Navy: `#062345`
 - Burgundy: `#80283A`
-- Display and body: Akzidenz Light / Akzidenz Bold family first, with system fallbacks. Licensed webfont files are not currently in the repository.
-- Logo emblem: assets/genovity-mark.svg, traced from the original Genovity logo image supplied by the company contact in this project. The original supplied image remains the visual source of truth; verify the trace against the master artwork before production.
-- Design system: design-system/genovity/MASTER.md.
+- Typeface direction: Akzidenz Light / Akzidenz Bold, with system fallbacks.
+- Logo: `assets/genovity-mark.svg` is traced from the logo image supplied in the project; it is not the original vector master.
+- Full design rules: `design-system/genovity/MASTER.md`.
 
-## UI/UX approach
-The design applies the UI UX Pro Max methodology at the design-decision level:
-- B2B software/services positioning and clear service discovery.
-- Editorial, high-contrast corporate layout with restrained geometric visual language.
-- Consistent spacing, typography hierarchy, button states and section rhythm.
-- Responsive breakpoints for mobile/tablet/desktop.
-- Keyboard-operable navigation, visible focus behavior inherited from native controls, reduced-motion support, semantic landmarks and descriptive link labels.
-- Avoids generic AI gradients, stock-style AI imagery and excessive card decoration.
+## Design method
+The redesign follows the UI/UX Pro Max catalog direction for B2B Service, Minimalism & Swiss Style, and Accessible & Ethical:
+- Editorial hierarchy and disciplined grid.
+- Clear capability discovery and product information.
+- Navy/burgundy brand palette.
+- Responsive layouts, keyboard-operable mobile navigation, visible focus and reduced-motion support.
+- No fabricated product screenshots, team portraits, testimonials or certification marks.
 
-Reference methodology: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+The upstream UI/UX Pro Max files and bundled catalog data were inspected. Its local BM25 search script was not executed in the available environment.
 
-## Important content and asset verification notes
-This is an initial working build, not a verified pixel-perfect reproduction of every live page. Publicly indexed content was used from:
+## Content references
+Content and terminology are grounded in Genovity's public pages:
 - https://genovity.com/
 - https://genovity.com/about-us/
 - https://genovity.com/management-team/
 - https://genovity.com/genovity-star-suite-products/
 - https://genovity.com/appgen/
+- https://genovity.com/PDF/Genovity-Profile-Overview-for-Website-version-1.0.pdf
 
-The live site currently presents a browser verification challenge to automated inspection. Therefore:
-1. The current header navigation is a clean proposed information architecture, not guaranteed to match every existing dropdown label/order exactly.
-2. Some explanatory text is condensed for the redesign; confirm all approved source copy before launch.
-3. The supplied Genovity emblem is represented by a traced SVG asset; compare it with the original master artwork before production. Executive initials and fabricated profile blocks have been removed rather than presented as portraits. Product mock screenshots have been replaced with restrained typographic product panels. Add only approved company-owned portraits, product screenshots, partner logos, testimonials, certificates and licensed font files.
-4. Validate all URLs, phone numbers, legal notices, contact forms, analytics, SEO metadata and accessibility before production deployment.
-5. No production website has been modified or published by this repository.
+Some long-form content has been condensed for the homepage. Product names and service descriptions should be reviewed by Genovity before launch.
 
-## Next development milestones
-- Complete page-by-page content inventory against the live website.
-- Reproduce the exact current navigation tree and every page URL.
-- Replace all temporary brand placeholders with official Genovity assets.
-- Add remaining service/product detail pages and verified contact form integration.
-- Run Lighthouse, responsive, accessibility and link checks.
-- Deploy preview for Genovity approval before production.
+## Known limitations / release gates
+- Akzidenz webfont files are not included; system fallbacks render until licensed files are supplied.
+- The SVG emblem is a trace of the supplied raster logo, not the source vector artwork.
+- Official leadership portraits and approved product screenshots are not included. Text-led treatments are intentional, not substitutes represented as real assets.
+- No visual browser QA, Lighthouse audit, screen-reader test or production deployment has been completed yet.
+- Verify phone, address, email, product details, privacy/legal content, analytics and contact workflow before launch.
