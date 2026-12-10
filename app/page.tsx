@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { siteContent } from "@/content/site";
 import { ProcessStep, SectionHeading, ServiceCard } from "@/components/sections";
+import { FAQAccordion } from "@/components/faq-accordion";
 
 export default function HomePage() {
   return (
@@ -82,14 +83,7 @@ export default function HomePage() {
       <section className="section section-dark faq-section">
         <div className="container faq-layout">
           <div><SectionHeading eyebrow="GOOD TO KNOW" title="A few useful answers." description="A quick overview of Genovity's location, services and product focus." light /><Link className="text-link text-link-light" href="/contact/">Talk to the team <ArrowUpRight size={17} aria-hidden="true" /></Link></div>
-          <div className="faq-list">
-            {siteContent.faqs.map((item, index) => (
-              <details className="faq-item" key={item.question}>
-                <summary><span>{String(index + 1).padStart(2, "0")}</span>{item.question}<i aria-hidden="true">+</i></summary>
-                <p>{item.answer}</p>
-              </details>
-            ))}
-          </div>
+          <FAQAccordion items={siteContent.faqs} />
         </div>
       </section>
 
