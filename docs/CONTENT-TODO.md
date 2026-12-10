@@ -1,15 +1,31 @@
 # Content and launch decisions
 
-This list contains only facts, assets, or decisions not confirmed in the supplied build brief.
+This list distinguishes implemented fallbacks from decisions or source assets that are still required for a fully approved production launch.
 
-- Supply the two original 607×160 logo files (dark-background and light-background versions) and confirm their canonical filenames. The current header/footer use a temporary text lockup. The existing `assets/genovity-mark.svg` is not approved as an original master and is not used as the site logo.
-- Supply real team portraits and written consent for publication, if portraits are wanted.
-- Supply a public contact email address, if one should appear on the site.
-- Supply the production form endpoint for `NEXT_PUBLIC_FORM_ENDPOINT`; the form must not be considered production-ready until it is wired and tested.
-- Decide whether AppGen should ship. It is excluded from navigation and pages for now.
-- Confirm whether any certification or membership claim can be documented. No such claims are published.
-- Confirm whether the five published team names and their titles are current. Individual profiles remain withheld until titles and one-line focus statements are confirmed.
-- Decide whether the old product names Star-CRM and Star-Framework refer to current products. No pages or feature claims are created for them; legacy URLs will redirect to the nearest confirmed destination.
-- Confirm the exact current copy and source URL for the existing blog post “Telco Billing System Implementation Methodology” dated 27 July 2023, so the migration can preserve the article rather than inventing its body.
-- Confirm the data storage location and retention period for contact-form submissions before publishing the privacy policy. The current build has no backend and must not claim storage practices that have not been implemented.
-- Confirm the static map image asset or approve a non-tracking static map illustration for the About page.
+## Required assets and approvals
+
+- **Original Genovity logo files are still missing.** Supply the two original 607×160 logo files (dark-background and light-background versions). Place them in `public/brand/` using the filenames documented in `public/brand/README.md`. The header and footer currently use a clearly temporary text lockup. Do not use `assets/genovity-mark.svg` as a substitute; it is not approved as the original master.
+- Supply real team portraits and written consent if portraits are wanted.
+- Confirm the five published team names and their current titles. The public Team page intentionally avoids unverified individual profiles.
+- Confirm the exact current copy and source URL for the existing blog post “Telco Billing System Implementation Methodology” dated 27 July 2023. The blog archive page lists the article but does not invent or republish its body.
+- Confirm whether the product names Express Development Platforms and D2k2Ang have approved public descriptions. Their names are listed without invented feature claims.
+- Decide whether AppGen should ship. It remains excluded from navigation and pages.
+- Confirm whether any certification, membership or partner claims can be documented. No such claims are published.
+- Confirm whether old product names Star-CRM and Star-Framework refer to current products. No feature pages are created for them.
+- Approve a static map visual for the About page if one is required; no tracking map embed is included.
+
+## Contact and privacy
+
+- The existing public Genovity website currently publishes `info@genovity.com`; the new site uses it for direct email links and the no-backend mailto fallback.
+- A production form endpoint is optional. Without `NEXT_PUBLIC_FORM_ENDPOINT`, the enquiry form validates the fields and opens the visitor's email application; the website does not submit or store the enquiry.
+- If an online endpoint is configured, confirm the receiving service, information collected, access, storage location, retention period and access/deletion process. Update the Privacy page to match the actual implementation before enabling it.
+- Test the email address and both telephone numbers with the business owner before launch.
+
+## Migration and launch
+
+- Retrieve and export the complete old WordPress sitemap. The live sitemap endpoint could not be retrieved during this implementation because the live host challenged or blocked automated access.
+- Complete and test the 301 redirect map in `docs/REDIRECTS.md`, including the 32 legacy service/demo URL mappings from the original brief. No guessed path mappings are published.
+- Run the repository CI workflow and verify lint + static production build.
+- Generate and commit `package-lock.json` from the intended Node/npm toolchain, then switch CI to `npm ci`.
+- Complete responsive, keyboard, contrast, broken-link and Lighthouse checks on the generated static export.
+- Confirm Cloudflare Pages project settings and test the deployment on a preview domain before changing production hosting or DNS.
