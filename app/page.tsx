@@ -47,7 +47,7 @@ export default function HomePage() {
       <section className="home-star-suite section section-dark">
         <div className="container home-star-suite-grid">
           <div><p className="eyebrow"><span className="section-index">03</span> GENOVITY PRODUCT</p><p className="product-kicker">STAR-SUITE</p><h2>Telecom onboarding and identity capabilities.</h2><p>Secure onboarding, automated provisioning and digital identity verification for telecom operators.</p><Link className="button button-primary" href="/products/star-suite/">Explore Star-Suite <ArrowUpRight size={17} /></Link></div>
-          <div className="home-product-photo"><Image src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85" alt="Digital analytics dashboard displayed on a workstation" fill sizes="(max-width: 900px) 100vw, 50vw" unoptimized style={{ objectFit: "cover" }} /></div>
+          <div className="home-product-photo"><Image src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=88" alt="Macro view of a precision-engineered circuit board" fill sizes="(max-width: 900px) 100vw, 50vw" unoptimized style={{ objectFit: "cover" }} /></div>
                 </div>
       </section>
 
