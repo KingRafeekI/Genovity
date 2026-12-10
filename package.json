@@ -20,10 +20,10 @@
     "@types/react": "latest",
     "@types/react-dom": "latest",
     "eslint": "latest",
-    "eslint-config-next": "latest",
     "tailwindcss": "latest",
     "typescript": "latest",
-    "@next/eslint-plugin-next": "latest"
+    "@next/eslint-plugin-next": "latest",
+    "typescript-eslint": "latest"
   },
   "engines": {
     "node": ">=20.9.0",
