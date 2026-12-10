@@ -302,3 +302,15 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .contact-form { grid-template-columns: 1fr; }
   .form-field-wide, .form-submit-row, .form-status { grid-column: auto; }
 }
+
+
+/* FAQ accordion buttons (single-open interaction) */
+.faq-question { margin: 0; }
+.faq-question button { width: 100%; display: grid; grid-template-columns: 2.5rem 1fr 1.5rem; align-items: center; gap: .75rem; padding: 1.25rem 0; border: 0; background: transparent; color: white; text-align: left; font-weight: 600; cursor: pointer; }
+.faq-question button > span { color: #C58B98; font-size: .7rem; letter-spacing: .1em; }
+.faq-question button > svg { justify-self: end; color: #C58B98; transition: transform 180ms ease; }
+.faq-item.is-open .faq-question button > svg { transform: rotate(180deg); }
+.faq-answer { max-width: 650px; padding: 0 2rem 1.25rem 3.25rem; color: var(--color-text-dark-muted); }
+.faq-answer p { margin: 0; }
+.faq-answer[hidden] { display: none; }
+.faq-question button:focus-visible { outline-color: #E6A7B4; outline-offset: 4px; }
