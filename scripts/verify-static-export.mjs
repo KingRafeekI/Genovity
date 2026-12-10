@@ -14,19 +14,21 @@ const requiredFiles = [
   "services/index.html",
   "products/index.html",
   "products/star-suite/index.html",
+  "products/appgen/index.html",
+  "products/express-development/index.html",
   "about/index.html",
   "team/index.html",
   "contact/index.html",
   "privacy/index.html",
   "blog/index.html",
   "services/offshore-software-development/index.html",
-  "services/banking-technology/index.html",
-  "services/telecom-and-billing/index.html",
   "services/software-testing-and-qc/index.html",
   "services/application-support/index.html",
   "services/implementation/index.html",
   "services/localization/index.html",
   "services/offshore-centre-management/index.html",
+  "services/on-track-banking/index.html",
+  "services/on-track-telco/index.html",
 ];
 
 const missing = requiredFiles.filter((file) => !existsSync(join(output, file)));
