@@ -1,52 +1,56 @@
 # Genovity corporate website
 
-A new Next.js App Router application for the Genovity corporate website. The project is configured for static export and is not connected to production hosting, DNS, or the live WordPress site.
+A Next.js App Router corporate website for Genovity, configured for static export. This repository is separate from the current WordPress production site; it does not change production hosting or DNS.
 
 ## Requirements
 
-- Node.js 20.9 or newer
+- Node.js 20.9 or newer (CI currently uses Node.js 22)
 - npm
 
-## Install
+## Install and run locally
 
 ```bash
 npm install
-```
-
-## Development
-
-```bash
 npm run dev
 ```
 
 Open http://localhost:3000.
 
-## Static production build
+## Production static export
 
 ```bash
+npm run lint
 npm run build
 ```
 
-The static export is written to `out/`. The build uses Next.js static export mode (`output: "export"`) and the Next Image component is configured for static export.
+The static export is written to `out/`. The application uses Next.js static export mode (`output: "export"`), trailing-slash routes and unoptimized Next Image configuration for static hosting.
 
 ## Cloudflare Pages
 
-- Framework preset: **Next.js (Static HTML Export)** or **None** if the preset attempts to add a server runtime.
+- Framework preset: **None** or **Next.js (Static HTML Export)** if it does not add a server runtime.
 - Build command: `npm run build`
 - Build output directory: `out`
-- Environment secrets: none required for static pages.
-- If a form endpoint is configured later, set `NEXT_PUBLIC_FORM_ENDPOINT` to its public endpoint. Do not put secret keys in a `NEXT_PUBLIC_` variable.
+- Node version: 22
+- Optional environment variable: `NEXT_PUBLIC_FORM_ENDPOINT`. Configure only after the receiving service and privacy disclosures are approved. Do not put secret keys in a `NEXT_PUBLIC_` variable.
 
-Do not deploy until the form endpoint, privacy disclosures, original logo assets, content approvals, redirects, and the full definition-of-done checks are complete.
+The current contact form has a no-backend fallback: it validates the fields and prepares an email to `info@genovity.com` in the visitor's email application. It does not store enquiry data on the website.
 
-## Analytics
+## Quality checks
 
-No analytics or tracking scripts are shipped. If analytics is added later, it must be cookieless or introduced only behind an appropriate consent mechanism.
+A GitHub Actions workflow runs ESLint and the static production build for pushes and pull requests to `main`. The repository currently does not include a generated `package-lock.json`; create and commit one with the intended Node/npm toolchain before treating dependency installation as reproducible. CI uses `npm install` until that lockfile is committed.
 
 ## Brand and content constraints
 
-The fixed Genovity brand palette and typography are documented in `docs/DESIGN.md`. The UI/UX Pro Max raw output is preserved in `docs/design-system-output.md`; the client brief takes precedence over generic recommendations. Open content and launch decisions are tracked in `docs/CONTENT-TODO.md`.
+- Fixed colours and typography are documented in `docs/DESIGN.md`.
+- The UI/UX Pro Max raw output is preserved in `docs/design-system-output.md`; the client brief takes precedence over generic recommendations.
+- Original dark/light Genovity logo assets are still required. The header/footer currently use a temporary text lockup. See `public/brand/README.md`.
+- Content approvals and launch dependencies are tracked in `docs/CONTENT-TODO.md`.
+- The old WordPress URL inventory and redirect map are tracked in `docs/REDIRECTS.md`.
 
-## Current implementation status
+## Current implementation
 
-The repository is in the foundation phase: Next.js configuration, global tokens, the application layout, a responsive navigation shell, footer, and the initial home hero are present. This is not a finished site. Route content, service/product detail pages, the contact form, privacy policy, blog migration, redirects, sitemap, robots file, and complete accessibility/performance validation remain to be implemented and verified.
+Implemented routes include the homepage, service index and eight service detail routes, product index and Star-Suite detail, About, Team, Contact, Privacy, Blog archive, and a custom 404. Service descriptions are maintained in typed content modules. The FAQ accordion permits one open item at a time and supports keyboard interaction.
+
+## Production status
+
+The project is **not yet cleared for production launch**. The original logo assets, verified archived blog body, old-site URL inventory/301 rules, package lockfile and real build/accessibility/performance validation remain launch gates. Do not replace the current WordPress site or change DNS until those items are closed and a preview deployment is accepted.
