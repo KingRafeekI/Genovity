@@ -24,7 +24,7 @@ Primary references:
 - Dividers: #DCE3E9
 - Burgundy tint for dark-surface micro accents only: #D99AA6
 - Avoid gold/yellow as a brand accent, generic AI gradients, random neon, emoji icons, and invented partner/certification marks.
-- Brand lockup: circular G-inspired emblem + GENOVITY wordmark + GENUINELY INNOVATIVE tagline. Current SVG is a vector redraw guided by the published corporate profile; replace with the original supplied vector master if obtained.
+- Brand lockup: circular G emblem + GENOVITY wordmark + GENUINELY INNOVATIVE tagline. The current emblem SVG is traced from the original logo image supplied in this project. Preserve the original proportions, geometry and navy/burgundy colors; do not invent or reinterpret the mark.
 - Typeface: Akzidenz Light / Akzidenz Bold. The repository currently references this family first, with Helvetica/Arial fallback. Licensed webfont files are not present and must be supplied/cleared before launch; do not silently substitute a Google font and call it brand-compliant.
 
 ## UI/UX Pro Max catalog match
