@@ -37,3 +37,9 @@ h1,h2{letter-spacing:-.035em}
 .product-art .art-cross{color:#d99aa6}
 .footer .brand-name small{color:#d99aa6}
 @media(max-width:760px){.brand-logo{width:42px;height:42px}.brand-name{font-size:17px}}
+
+/* Brand-led hero focal point and Swiss-style restraint */
+.hero-emblem{width:92px;height:92px;object-fit:contain}
+.orbit{border-color:#ffffff22}
+.orbit-one{border-color:#80283a55}
+.product-card:hover{box-shadow:none}
