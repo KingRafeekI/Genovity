@@ -25,3 +25,9 @@ jobs:
         run: npm run lint
       - name: Build static website
         run: npm run build
+      - name: Export generated dependency lockfile
+        uses: actions/upload-artifact@v4
+        with:
+          name: genovity-package-lock
+          path: package-lock.json
+          if-no-files-found: error
