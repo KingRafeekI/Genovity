@@ -24,7 +24,7 @@ export default function HomePage() {
           </div>
           <div className="hero-signature"><span>CAIRO, EGYPT</span><i /><span>BANKING TECHNOLOGY</span><i /><span>TELECOMMUNICATIONS</span></div>
         </div>
-        <div className="brand-hero-side" aria-hidden="true"><span>GENOVITY</span><strong>G.</strong><small>SOFTWARE · SYSTEMS · SOLUTIONS</small></div>
+        <div className="cinematic-stage" aria-hidden="true"><div className="stage-halo" /><div className="stage-person"><i /><b /><span /></div><div className="stage-platform platform-one" /><div className="stage-platform platform-two" /><div className="stage-platform platform-three" /><span className="stage-label stage-label-one">ENGINEERING</span><span className="stage-label stage-label-two">INDUSTRY EXPERTISE</span><span className="stage-label stage-label-three">DELIVERY</span></div>
       </section>
 
       <section className="home-introduction section section-light">
