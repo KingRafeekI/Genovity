@@ -1,15 +1,26 @@
+import Image from "next/image";
 import Link from "next/link";
 
-/**
- * Temporary text lockup only. Replace with the supplied original Genovity
- * logo assets when the approved dark and light files are added.
- * Do not redraw or trace the logo in code.
- */
-export function BrandMark({ light = false }: { light?: boolean }) {
+type BrandMarkProps = {
+  background?: "dark" | "light";
+  priority?: boolean;
+};
+
+export function BrandMark({ background = "dark", priority = false }: BrandMarkProps) {
+  const logo = background === "dark"
+    ? "/brand/genovity-logo-dark.svg"
+    : "/brand/genovity-logo-light.svg";
+
   return (
-    <Link className={light ? "wordmark wordmark-light" : "wordmark"} href="/" aria-label="Genovity home">
-      GENOVITY
-      <span>GENUINELY INNOVATIVE</span>
+    <Link className={`brand-mark brand-mark-${background}`} href="/" aria-label="Genovity home">
+      <Image
+        className="brand-mark-image"
+        src={logo}
+        width={607}
+        height={180}
+        alt="Genovity — Genuinely Innovative"
+        priority={priority}
+      />
     </Link>
   );
 }
