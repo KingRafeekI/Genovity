@@ -140,3 +140,19 @@ h1,h2{line-height:1.04;letter-spacing:-.045em}h2{font-size:clamp(38px,4.5vw,62px
  .container{width:calc(100% - 32px)}.hero-visual{margin-inline:-4px}.hero-visual-bottom{gap:7px}
  .team-grid h3{font-size:15px}.team-grid article>span:last-child{font-size:11px}
 }
+
+/* Product panels: editorial identity, not simulated product screenshots */
+.product-art{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:28px 30px;gap:12px}
+.product-art:before,.product-art:after{content:none!important}
+.product-wordmark>span{font:700 clamp(28px,3vw,42px)/.9 var(--display);letter-spacing:.08em;color:#fff;z-index:1}
+.product-wordmark>small,.app-art>small{font-size:8px;letter-spacing:.2em;color:#d4dce4;z-index:1}
+.product-wordmark{background:var(--navy)}
+.d2o-art{align-items:flex-start;justify-content:center;padding:28px 30px}
+.d2o-wordmark{font:700 54px/.9 var(--display);letter-spacing:-.06em;color:var(--burgundy)}
+.d2o-descriptor{font-size:8px;letter-spacing:.11em;color:#566779;line-height:1.8}
+.d2o-descriptor i{font-style:normal;color:var(--burgundy);padding:0 3px}
+.app-art{background:#e9eef2;justify-content:center}
+.appgen-mark{font:700 48px/.9 var(--display);letter-spacing:-.07em;color:var(--navy)}
+.appgen-mark span{color:var(--burgundy)}
+.app-art>small{color:#617184}
+@media(max-width:760px){.product-art{height:160px}.d2o-wordmark{font-size:48px}}
