@@ -72,7 +72,7 @@ export default async function ServiceDetailPage({ params }: Props) {
               <p className="eyebrow">SERVICE DETAIL / 0{index + 1}</p>
               <h2>{section.title}</h2>
               <p>{section.body}</p>
-              {section.items?.length ? <ul>{section.items.map((item: string) => <li key={item}><Check size={17} aria-hidden="true"/><span>{item}</span></li>)}</ul> : null}
+              {"items" in section && section.items.length ? <ul>{section.items.map((item: string) => <li key={item}><Check size={17} aria-hidden="true"/><span>{item}</span></li>)}</ul> : null}
             </div>
             {index === 0 ? <div className="service-specific-image"><Image src={serviceVisuals[service.slug] || serviceVisuals["offshore-software-development"]} alt={service.title + " technology environment"} fill sizes="(max-width: 900px) 100vw, 46vw" unoptimized style={{objectFit:"cover"}} /></div> : <div className="service-specific-note"><span>GENOVITY / {service.shortTitle.toUpperCase()}</span><p>{section.title}</p></div>}
           </div>
