@@ -40,7 +40,7 @@ The upstream skill's bundled CSV catalogs were inspected directly:
 - Strong navy fields for hero and service/CTA sections; white/light neutral content surfaces.
 - Burgundy is the distinctive accent for calls to action, small rules, emphasis and active states.
 - Use generous whitespace, clear hierarchy, fine dividers, and disciplined alignment.
-- Use authentic product screenshots, approved team portraits, customer evidence and product diagrams when available. Do not fabricate client logos, certifications, testimonials or executive photography.
+- Use authentic product screenshots, approved team portraits, customer evidence and product diagrams when available. Until approved assets exist, use typographic product panels and text-first leadership listings; never fabricate UI screenshots, client logos, certifications, testimonials or executive photography.
 
 ## Layout and interaction
 - Desktop content width: approximately 1160px; fluid gutters.
