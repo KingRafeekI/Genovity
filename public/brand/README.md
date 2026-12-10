@@ -1,12 +1,12 @@
-# Genovity original logo assets
+# Genovity logo assets
 
-The original Genovity logo artwork has **not** been added to this repository yet.
+The site now uses the official horizontal Genovity secondary logo artwork extracted as vector paths from the supplied **4- Brand Guide - Genovity.pdf**:
 
-Please place the two supplied original logo files here without editing or redrawing them:
+- `genovity-logo-light.svg` — navy/burgundy artwork for light surfaces.
+- `genovity-logo-dark.svg` — white/burgundy artwork for dark navy surfaces.
 
-- `genovity-logo-dark.svg` or `.png` — intended for dark backgrounds.
-- `genovity-logo-light.svg` or `.png` — intended for light backgrounds.
+The artwork was extracted from the brand guide's logo pages; it was not redrawn or typeset with substitute fonts. The transparent SVG variants preserve the brand guide's geometry and colours. The source guide shows this horizontal lockup as the secondary logo and provides variants for light and dark backgrounds.
 
-The supplied artwork is expected to be 607 × 160. Preserve the aspect ratio and original colours. Do not use `assets/genovity-mark.svg` as a replacement: it is not approved as the original master logo.
+The original standalone 607×160 master files were not present in the Library. If those masters are supplied later, compare them against these vectors and replace only if they are the approved current masters. Do not stretch, recolour, add effects, or alter the logo proportions.
 
-Once the files are supplied, update `components/brand-mark.tsx` to render the correct variant for the header and footer, then remove the temporary text lockup.
+The website uses these files through `components/brand-mark.tsx`. Pass `background="dark"` on dark surfaces and `background="light"` on light surfaces.
