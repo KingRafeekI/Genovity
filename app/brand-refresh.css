@@ -1,13 +1,32 @@
-/* Genovity brand refinement — original logo artwork remains untouched */
+/* Genovity brand refinement — transparent original artwork, no backing panel */
 .brand-mark {
-  width: clamp(150px, 15vw, 184px);
-  padding: 7px 10px;
-  border-radius: 3px;
-  background: #fff;
-  box-shadow: 0 5px 22px rgba(0,0,0,.12);
+  display: inline-flex;
+  width: clamp(156px, 15vw, 190px);
+  flex: 0 0 auto;
+  align-items: center;
+  padding: 0;
+  overflow: hidden;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 0 !important;
+  border-radius: 0 !important;
 }
-.brand-mark-image { width: 100%; height: auto; }
+.brand-mark-image { display: block; width: 100%; height: auto; object-fit: contain; }
 .footer-grid .brand-mark { width: 190px; margin-bottom: .75rem; }
+
+/* Light brand rail: preserve original navy and burgundy logo artwork */
+.site-header, .site-header.is-scrolled {
+  background: rgba(245,247,249,.97) !important;
+  border-bottom: 1px solid rgba(6,35,69,.12) !important;
+  backdrop-filter: blur(16px);
+}
+.desktop-nav > a:not(.button) { color: #062345 !important; }
+.desktop-nav > a:not(.button):hover { color: #80283a !important; }
+.menu-toggle { color: #062345 !important; border-color: rgba(6,35,69,.35) !important; }
+.site-footer { background: #eef1f4 !important; color: #062345 !important; }
+.footer-grid h2 { color: #062345 !important; }
+.footer-grid a:not(.brand-mark), .footer-grid p, .footer-bottom { color: #45576a !important; }
+.footer-bottom { border-color: rgba(6,35,69,.16) !important; }
 
 /* Stronger, consistent typographic hierarchy */
 h1, h2, h3, h4 { font-weight: 700 !important; }
@@ -37,30 +56,34 @@ h1, h2, h3, h4 { font-weight: 700 !important; }
 
 /* Star-Suite: technology infrastructure, not a generic dashboard stock image */
 .home-product-photo { min-height: 460px; }
-.home-product-photo img { filter: saturate(.82) contrast(1.08); }
+.home-product-photo img { filter: saturate(.9) contrast(1.08); }
 .home-product-photo:after {
-  background:
-    linear-gradient(120deg, rgba(4,24,47,.10), rgba(4,24,47,.52)),
-    linear-gradient(0deg, rgba(128,40,58,.16), transparent 55%);
+  background: linear-gradient(120deg, rgba(4,24,47,.08), rgba(4,24,47,.44)),
+    linear-gradient(0deg, rgba(128,40,58,.2), transparent 55%);
 }
-.starsuite-hero { isolation: isolate; }
+.starsuite-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #04182f;
+}
 .starsuite-hero::before {
   content: "";
   position: absolute;
-  z-index: 0;
+  z-index: -1;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(4,24,47,.98) 0%, rgba(4,24,47,.90) 47%, rgba(4,24,47,.48) 100%),
+    linear-gradient(90deg, rgba(4,24,47,.98) 0%, rgba(4,24,47,.9) 44%, rgba(4,24,47,.48) 100%),
     url("https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=2200&q=88") center 48% / cover;
-  opacity: .9;
 }
 .starsuite-hero .container { position: relative; z-index: 1; }
 
 /* Team photographs share one consistent editorial frame.
    AI retouching is intentionally not simulated with CSS filters. */
 .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.team-person-photo {
+ .team-person-photo {
   aspect-ratio: 4 / 5;
+  background: #f2f4f6;
   min-height: 0 !important;
   height: auto;
   background: #dfe4e8;
@@ -68,7 +91,7 @@ h1, h2, h3, h4 { font-weight: 700 !important; }
 }
 .team-person-photo img {
   object-fit: cover !important;
-  object-position: center 18% !important;
+  object-position: center 14% !important;
 }
 
 /* Navigation and control micro-interactions */
@@ -105,9 +128,9 @@ h1, h2, h3, h4 { font-weight: 700 !important; }
   place-items: center;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 50% 48%, rgba(6,35,69,.9), transparent 38%),
-    radial-gradient(ellipse at 50% 50%, rgba(128,40,58,.15), transparent 58%),
-    #04182f;
+    radial-gradient(ellipse at 50% 48%, rgba(6,35,69,.08), transparent 38%),
+    radial-gradient(ellipse at 50% 50%, rgba(128,40,58,.08), transparent 58%),
+    #f2f4f6;
 }
 .route-loader::before, .route-loader::after {
   content: "";
@@ -140,17 +163,17 @@ h1, h2, h3, h4 { font-weight: 700 !important; }
   position: relative;
   z-index: 1;
   width: clamp(165px, 22vw, 230px);
-  padding: 12px 14px;
-  border-radius: 3px;
-  background: #fff;
-  box-shadow: 0 0 52px rgba(93,142,190,.22);
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
   animation: genovity-pulse 1.8s ease-in-out infinite;
 }
 .route-loader-logo img { display: block; width: 100%; height: auto; }
 .route-loader-status {
   position: absolute;
   top: calc(50% + 142px);
-  color: #d6e1ec;
+  color: #062345;
   font-size: .68rem;
   font-weight: 600;
   letter-spacing: .28em;
