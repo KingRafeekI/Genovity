@@ -780,3 +780,32 @@ a:focus-visible,button:focus-visible{outline-offset:4px}
 .service-final-cta h2{color:white}
 .service-final-cta>p:not(.eyebrow){color:var(--color-text-dark-muted)}
 @media(max-width:900px){.service-specific-layout{grid-template-columns:1fr}.service-specific-image{min-height:320px}.service-specific-copy ul{grid-template-columns:1fr}}
+
+
+/* Pinterest-led fluid light language: soft fields, translucent depth and quiet text zones */
+.home-hero-photo-shade{
+  background-image:
+    radial-gradient(ellipse 42% 34% at 77% 28%,rgba(68,142,194,.30),transparent 72%),
+    radial-gradient(ellipse 38% 32% at 87% 82%,rgba(128,40,58,.28),transparent 72%),
+    linear-gradient(90deg,rgba(4,24,47,.97) 0%,rgba(4,24,47,.87) 43%,rgba(4,24,47,.38) 100%),
+    linear-gradient(0deg,rgba(4,24,47,.42),transparent 45%);
+}
+.brand-hero:after,.page-hero:after,.team-hero:after,.about-photo-hero:after{
+  content:"";position:absolute;z-index:0;pointer-events:none;inset:0;
+  background:
+    radial-gradient(ellipse 26% 18% at 82% 22%,rgba(106,164,205,.15),transparent 75%),
+    radial-gradient(ellipse 34% 22% at 94% 78%,rgba(128,40,58,.13),transparent 75%);
+  mix-blend-mode:screen;
+}
+.brand-hero-content,.page-hero .container,.team-hero-content,.about-photo-hero-copy{position:relative;z-index:2}
+.home-introduction,.home-sectors,.purpose-section,.values-section,.team-leadership,.product-family-section,.starsuite-modules{position:relative;isolation:isolate}
+.home-introduction:before,.purpose-section:before,.team-leadership:before,.product-family-section:before{
+  content:"";position:absolute;z-index:-1;pointer-events:none;width:min(36vw,500px);height:min(36vw,500px);border-radius:58% 42% 47% 53%/42% 57% 43% 58%;
+  background:radial-gradient(ellipse at 40% 40%,rgba(128,40,58,.10),rgba(128,40,58,.025) 42%,transparent 72%);
+  filter:blur(12px);inset-inline-end:-10%;inset-block-start:8%;
+}
+.service-specific-image,.starsuite-module-image,.about-photo-panel,.value-graphic,.team-person-photo,.product-family-image{box-shadow:0 20px 60px rgba(4,24,47,.07)}
+.service-specific-image img,.starsuite-module-image img,.about-photo-panel img,.value-graphic img,.team-person-photo img,.product-family-image img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.service-specific-image:hover img,.starsuite-module-image:hover img,.about-photo-panel:hover img,.product-family-image:hover img{transform:scale(1.035)}
+.team-leadership{background-image:radial-gradient(ellipse 35% 45% at 100% 12%,rgba(128,40,58,.06),transparent 75%)}
+@media(prefers-reduced-motion:reduce){.service-specific-image img,.starsuite-module-image img,.about-photo-panel img,.value-graphic img,.team-person-photo img,.product-family-image img{transition:none}}
