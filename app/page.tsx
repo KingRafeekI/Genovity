@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { ArrowUpRight, Code2, Network, ShieldCheck } from "lucide-react";
-import { siteContent } from "@/content/site";
 
 const sectors = [
   { number: "01", title: "Banking technology", detail: "Software delivery and technology support for banking environments.", href: "/services/banking-technology/", icon: ShieldCheck },
