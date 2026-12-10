@@ -43,7 +43,7 @@ A GitHub Actions workflow is configured to run ESLint and the static production 
 ## Brand and content constraints
 
 - Fixed colours and typography are documented in `docs/DESIGN.md`.
-- The UI/UX Pro Max raw output is preserved in `docs/design-system-output.md`; the client brief takes precedence over generic recommendations.
+- Reviewed UI/UX Pro Max recommendations and rejected conflicts are recorded in `docs/design-system-output.md`; the client brief takes precedence over generic recommendations.
 - The header and footer now use the official horizontal dark/light logo variants extracted as vector artwork from the supplied Genovity Brand Guide. See `docs/BRAND-ASSETS.md`.
 - Content approvals and launch dependencies are tracked in `docs/CONTENT-TODO.md`.
 - The 32 approved legacy `/service/` demo redirects, four additional exact page redirects and the team-profile wildcard are in `public/_redirects`; remaining old WordPress paths are tracked in `docs/REDIRECTS.md`.
