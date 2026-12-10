@@ -1,59 +1,72 @@
 # Genovity — Master Design System
 
-## Source of truth and scope
-This system translates the company's public corporate profile and established brand direction into a web UI system. The UI/UX Pro Max skill's official SKILL.md and bundled product, style, color, typography and landing-pattern datasets were inspected to select the catalog matches documented below. The CLI's local BM25 search command was not executed in this environment.
-
-Primary references:
+## Source of truth
+- Company website: https://genovity.com/
+- About: https://genovity.com/about-us/
+- Management: https://genovity.com/management-team/
+- Star-Suite: https://genovity.com/genovity-star-suite-products/
+- AppGen: https://genovity.com/appgen/
 - Corporate profile: https://genovity.com/PDF/Genovity-Profile-Overview-for-Website-version-1.0.pdf
-- Live company website: https://genovity.com/
-- UI/UX Pro Max skill: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- UI/UX Pro Max: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 
-## Product and audience
-- Product: corporate B2B technology and software-services website.
-- Audience: CIOs, CTOs, banking and telecom decision-makers, software product companies, and international buyers seeking offshore delivery.
-- Primary conversion: qualified business inquiry / partnership conversation.
-- Information architecture: company credibility, service capabilities, industry expertise, products, delivery approach, leadership, contact.
+The upstream UI/UX Pro Max SKILL.md and bundled product, style, color, typography and landing-pattern catalogs were inspected. The local BM25 CLI search was not executable in the available environment; do not describe this as a completed CLI search.
+
+## Product definition
+- Product: corporate B2B software, technology services and product portfolio website.
+- Primary audiences: banking and telecom decision-makers, software solution providers, application developers and international buyers seeking offshore software services.
+- Primary conversion: qualified business inquiry.
+- Core content: company positioning, specialist capabilities, sector expertise, banking consulting, products, delivery process, leadership and contact.
 
 ## Brand identity
-- Primary navy: #062345
-- Primary burgundy: #80283A
+- Navy: #062345
+- Burgundy: #80283A
 - White: #FFFFFF
-- Pale neutral: #F5F7F9
-- Body ink: #17283A
-- Muted text: #647487
+- Pale neutral: #F4F6F7
+- Ink: #14283B
+- Muted text: #617285
 - Dividers: #DCE3E9
-- Burgundy tint for dark-surface micro accents only: #D99AA6
-- Avoid gold/yellow as a brand accent, generic AI gradients, random neon, emoji icons, and invented partner/certification marks.
-- Brand lockup: circular G emblem + GENOVITY wordmark + GENUINELY INNOVATIVE tagline. The current emblem SVG is traced from the original logo image supplied in this project. Preserve the original proportions, geometry and navy/burgundy colors; do not invent or reinterpret the mark.
-- Typeface: Akzidenz Light / Akzidenz Bold. The repository currently references this family first, with Helvetica/Arial fallback. Licensed webfont files are not present and must be supplied/cleared before launch; do not silently substitute a Google font and call it brand-compliant.
+- Rose tint: #D6A0AA (dark-surface micro accent only)
+- Logo: assets/genovity-mark.svg is traced from the original image supplied by the user. It is not the original vector master. Preserve its proportions and colors; do not redraw or stylize it again.
+- Wordmark: GENOVITY with GENUINELY INNOVATIVE tagline.
+- Typeface direction: Akzidenz Light / Akzidenz Bold. Licensed webfont files are not currently present. The CSS uses system fallbacks; do not claim the licensed font is embedded.
 
-## UI/UX Pro Max catalog match
-The upstream skill's bundled CSV catalogs were inspected directly:
-- Product match: B2B Service (products.csv row 5) — Accessible & Ethical + Minimalism & Swiss Style; Feature-Rich Showcase pattern; professional blue + neutral grey.
-- Style match: Minimalism & Swiss Style (styles.csv row 1) — grid-based, spacious, high-contrast, low-decoration, visible focus, keyboard support and reduced motion.
-- Accessibility overlay: Accessible & Ethical (styles.csv row 8) — 16px+ body type, visible 3–4px focus ring, semantic HTML, skip links, reduced motion and 44px touch targets.
-- Landing pattern: Hero + Features + CTA (landing.csv row 1) and Feature-Rich Showcase (landing.csv row 31).
-- Brand override: Genovity's existing navy/burgundy palette and Akzidenz type direction take precedence over generic catalog palettes and font recommendations.
+## UI/UX Pro Max decisions applied
+- Product category: B2B Service.
+- Primary style: Minimalism & Swiss Style.
+- Accessibility overlay: Accessible & Ethical.
+- Layout direction: editorial hero, clear capabilities list, industry focus, product showcase, delivery process and decisive contact CTA.
+- Brand override: corporate navy/burgundy and Akzidenz direction take precedence over generic catalog palettes and font suggestions.
+- Avoid generic AI imagery, decorative gradients, fabricated app screenshots, fake team portraits, invented testimonials, partner marks or certifications.
 
-## Visual direction
-- Premium, restrained, editorial B2B technology aesthetic.
-- Strong navy fields for hero and service/CTA sections; white/light neutral content surfaces.
-- Burgundy is the distinctive accent for calls to action, small rules, emphasis and active states.
-- Use generous whitespace, clear hierarchy, fine dividers, and disciplined alignment.
-- Use authentic product screenshots, approved team portraits, customer evidence and product diagrams when available. Until approved assets exist, use typographic product panels and text-first leadership listings; never fabricate UI screenshots, client logos, certifications, testimonials or executive photography.
+## Layout system
+- Maximum content width: 1240px.
+- Fluid gutters: 22px mobile up to 72px desktop.
+- Header: sticky white navigation with restrained underline hover state and burgundy CTA.
+- Hero: deep navy field, large editorial typography, genuine logo emblem and restrained orbit/capability composition.
+- Services: dark navy numbered capability list with direct inquiry paths.
+- Industries: light neutral three-column editorial layout; stack on mobile.
+- Banking feature: burgundy full-width statement and consulting copy.
+- Products: structured horizontal product rows; brand typography only, no invented product UI screenshots.
+- Delivery: three-stage process with clear hierarchy.
+- Leadership: names/titles only until approved portrait assets and bios are available.
+- Contact: high-contrast navy CTA with direct email and telephone links.
+- Responsive breakpoints: 1050px, 820px and 600px.
 
-## Layout and interaction
-- Desktop content width: approximately 1160px; fluid gutters.
-- Mobile-first behavior; avoid horizontal overflow.
-- Header: visible logo lockup, predictable nav, keyboard-operable mobile menu, clear active and focus states.
-- Buttons and important controls: minimum 44px touch target where practical; visible hover/focus/disabled feedback.
-- Body text target: 16px with comfortable line-height; avoid tiny text for essential content.
-- Use semantic landmarks, descriptive link names, skip link, reduced-motion support and visible keyboard focus.
+## Accessibility gates
+- Semantic landmarks, skip link, descriptive nav and CTA labels.
+- Keyboard-operable mobile navigation, Escape closes and focus returns to menu toggle.
+- Visible focus outline.
+- Body copy 16px base with readable line-height.
+- Reduced-motion preference honored.
+- Mobile layouts must not cause horizontal overflow.
+- Verify at 360, 390, 600, 768, 1024 and 1440px.
+- Check contrast against WCAG AA before production.
 
-## Accessibility and pre-delivery gates
-- Text contrast target WCAG AA (4.5:1 for normal text; 3:1 for large text and UI components).
-- Keyboard test: tab order, dropdowns, mobile menu, Escape close and focus return.
-- Responsive checks: 360px, 390px, 768px, 1024px, 1440px; no clipped navigation or horizontal scrolling.
-- Reserve image dimensions to reduce layout shift; optimize raster assets to WebP/AVIF and lazy-load below-the-fold imagery.
-- Validate all fragment links, image alt text, form labels/errors, external-link behavior and reduced motion.
-- Do not mark the website launch-ready until visual screenshots and automated checks have been reviewed.
+## Release gates — not yet completed
+- Browser screenshots at desktop, tablet and mobile widths.
+- Lighthouse performance, accessibility, SEO and best-practices audits.
+- Keyboard and screen-reader review.
+- Link and contact detail verification.
+- Licensed Akzidenz font installation and exact logo-master comparison.
+- Add approved leadership portraits, product screenshots, testimonials, partner marks and certification evidence only after receiving official assets.
+- No production deployment until Genovity approves the preview.
