@@ -205,3 +205,15 @@ h1, h2, h3, h4 { font-weight: 700 !important; }
   [data-reveal] { opacity: 1; transform: none; transition: none; }
   .route-loader::before, .route-loader::after, .route-loader-orbit, .route-loader-logo { animation: none; }
 }
+
+/* ------------------------------------------------------------------
+   Overflow guard (2026-12-12)
+   Decorative shapes (.hero-glow, .hero-orbit, .process-section::after,
+   .page-hero::after) are deliberately positioned partly off-canvas.
+   Without clipping they widen the document and create a sideways
+   scrollbar on desktop and on phones. Clip at the root, and on the
+   sections that own the shapes.
+   ------------------------------------------------------------------ */
+html, body { overflow-x: clip; }
+.hero-shell, .page-hero, .process-section,
+.brand-hero, .team-hero, .service-detail-hero, .starsuite-hero { overflow-x: clip; }
