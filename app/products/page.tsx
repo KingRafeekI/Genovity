@@ -36,7 +36,7 @@ export default function ProductsPage() {
             <Link className="button button-primary" href="/products/star-suite/">Explore Star-Suite <ArrowUpRight size={17} aria-hidden="true" /></Link>
           </div>
           <div className="product-family-image">
-            <Image src="https://images.unsplash.com/photo-1684117234094-02bf80b93297?auto=format&fit=crop&w=1600&q=88" alt="Telecommunications transmission mast against an open sky" fill sizes="(max-width: 900px) 100vw, 48vw" unoptimized style={{objectFit:"cover",objectPosition:"62% 42%"}} />
+            <Image src="https://images.unsplash.com/photo-1684117234094-02bf80b93297?auto=format&fit=crop&w=1600&q=88" alt="Telecommunications transmission mast against an open sky" fill sizes="(max-width: 900px) 100vw, 48vw" unoptimized style={{objectFit:"cover",objectPosition:"78% 45%"}} />
           </div>
         </div>
         <div className="container product-family-list">
@@ -58,14 +58,14 @@ export default function ProductsPage() {
 
       <section className="section section-light appgen-promo-section">
         <div className="container appgen-promo-layout">
-          <div><p className="eyebrow">04 / APPGEN</p><h2>A low-code application generator platform.</h2><p>AppGen is described in Genovity's legacy material as a platform for scalable, multilingual, cloud-based enterprise applications for web and mobile. Its original page was marked Work in Progress.</p></div>
+          <div><p className="eyebrow">03 / APPGEN</p><h2>A low-code application generator platform.</h2><p>AppGen is described in Genovity's legacy material as a platform for scalable, multilingual, cloud-based enterprise applications for web and mobile. Its original page was marked Work in Progress.</p></div>
           <Link className="button button-primary" href="/products/appgen/">Explore AppGen <ArrowUpRight size={17}/></Link>
         </div>
       </section>
       <section className="section section-light platform-framework-section">
         <div className="container">
           <div className="platform-framework-copy">
-            <p className="eyebrow">03 / STAR-FRAMEWORK</p>
+            <p className="eyebrow">04 / STAR-FRAMEWORK</p>
             <h2>A method for faster, more cost-conscious software development.</h2>
             <p>The original Genovity portfolio describes Star-Framework as a method intended to reduce development costs and speed up software development. Contact Genovity to discuss its current scope and applicability.</p>
           </div>
