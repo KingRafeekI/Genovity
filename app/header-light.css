@@ -1,0 +1,22 @@
+/* Header — light rail.
+   The King's decision (2026-12-12): the header carries the original blue logo,
+   so the rail sits on the ivory surface the rest of the site uses. */
+
+.site-header.header-light,
+.site-header.header-light.is-scrolled {
+  background: rgba(245, 240, 233, .97) !important;
+  border-bottom: 1px solid rgba(6, 35, 69, .14) !important;
+  box-shadow: 0 10px 30px rgba(4, 24, 47, .08);
+  backdrop-filter: blur(18px) saturate(130%);
+}
+
+.site-header.header-light::after { opacity: .35; }
+
+.header-light .desktop-nav > a:not(.button) { color: var(--gv-navy) !important; }
+.header-light .desktop-nav > a:not(.button) svg { color: var(--gv-burgundy); }
+.header-light .desktop-nav > a:not(.button):hover { color: var(--gv-burgundy) !important; }
+
+.header-light .menu-toggle { color: var(--gv-navy) !important; border-color: rgba(6, 35, 69, .22) !important; }
+.header-light .menu-toggle:hover { color: var(--gv-burgundy) !important; border-color: var(--gv-burgundy) !important; }
+
+/* The mobile panel keeps its dark ground; only the bar turns light. */
