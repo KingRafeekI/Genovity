@@ -63,3 +63,66 @@ h3 {
   text-transform: uppercase;
 }
 .footer-grid p, .footer-grid a { font-size: .9rem; }
+
+/* The home "areas of focus" band renders on a light surface while its cards
+   inherited on-dark text colours from the dark-theme defaults. */
+.home-sectors .home-sector-row,
+.home-sectors .home-sector-copy strong { color: var(--gv-navy) !important; }
+.home-sectors .home-sector-copy small { color: var(--gv-ink-muted) !important; }
+.home-sectors .home-sector-row { border-color: var(--gv-line-light) !important; }
+.home-sectors .home-sector-number { color: var(--gv-burgundy) !important; }
+.home-sectors .home-sector-arrow { color: var(--gv-ink-muted) !important; }
+.section-light small, .section-light strong { color: inherit; }
+
+/* Light sections must stay light and keep dark text at every breakpoint.
+   globals.css layers section-specific backgrounds and inherited on-dark text
+   colours that resurface at phone widths, which made "Meet our management
+   team" dark navy with navy text on a 390px screen. */
+.section-light,
+.section-light.team-leadership,
+.section-light.values-section,
+.section-light.product-family-section,
+.section-light.purpose-section,
+.section-light.home-introduction,
+.team-leadership {
+  background: var(--gv-ivory) !important;
+  background-image: none !important;
+  color: var(--gv-ink) !important;
+}
+.section-light h1,
+.section-light h2,
+.section-light h3,
+.section-light h4,
+.team-leadership h1,
+.team-leadership h2,
+.team-leadership h3 {
+  color: var(--gv-navy) !important;
+}
+.section-light p,
+.section-light li,
+.section-light .section-intro,
+.team-leadership p,
+.team-leadership li {
+  color: var(--gv-ink-muted) !important;
+}
+.section-light .eyebrow,
+.team-leadership .eyebrow { color: var(--gv-burgundy) !important; }
+.section-light .team-person-copy h3 { color: var(--gv-navy) !important; }
+.section-light .team-person-role { color: var(--gv-burgundy) !important; }
+.section-light .team-person-index { color: var(--gv-burgundy) !important; }
+.section-light .team-person-link { color: var(--gv-navy) !important; }
+
+/* ------------------------------------------------------------------
+   Header direction B (light rail) — disabled by default.
+   The King has not chosen between the dark header and the original
+   light rail. To switch, move this block out of the comment and use
+   /brand/genovity-logo-light.svg in components/brand-mark.tsx.
+   ------------------------------------------------------------------
+.header-light .site-header,
+.site-header.header-light {
+  background: rgba(245,247,249,.97) !important;
+  border-bottom: 1px solid rgba(6,35,69,.12) !important;
+}
+.header-light .desktop-nav > a:not(.button),
+.site-header.header-light .desktop-nav > a:not(.button) { color: var(--gv-navy) !important; }
+*/
