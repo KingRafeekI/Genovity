@@ -126,3 +126,16 @@ h3 {
 .header-light .desktop-nav > a:not(.button),
 .site-header.header-light .desktop-nav > a:not(.button) { color: var(--gv-navy) !important; }
 */
+
+/* Star-Suite section: real photography replaces the old product illustration.
+   The image sits on an ivory surface, so it takes the same navy/burgundy wash
+   as the other photos on the site. */
+.product-family-image img { filter: saturate(.85) contrast(1.06); }
+.product-family-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(145deg, rgba(4,24,47,.05), rgba(4,24,47,.38) 70%),
+              linear-gradient(0deg, rgba(128,40,58,.22), transparent 58%);
+  pointer-events: none;
+}
