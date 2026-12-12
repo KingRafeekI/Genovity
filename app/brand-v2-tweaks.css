@@ -54,3 +54,12 @@ h3 {
   padding-block: clamp(7rem, 13vh, 9.5rem) clamp(2.5rem, 6vh, 4.5rem) !important;
 }
 .team-hero-content, .brand-hero-content { gap: 1rem; }
+
+/* The global heading scale above must not reach the footer column titles. */
+.footer-grid h2 {
+  font-size: .78rem !important;
+  letter-spacing: .2em !important;
+  line-height: 1.4 !important;
+  text-transform: uppercase;
+}
+.footer-grid p, .footer-grid a { font-size: .9rem; }
