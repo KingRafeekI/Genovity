@@ -19,4 +19,19 @@
 .header-light .menu-toggle { color: var(--gv-navy) !important; border-color: rgba(6, 35, 69, .22) !important; }
 .header-light .menu-toggle:hover { color: var(--gv-burgundy) !important; border-color: var(--gv-burgundy) !important; }
 
-/* The mobile panel keeps its dark ground; only the bar turns light. */
+/* Mobile menu: a full-screen opaque panel. Nothing from the page shows through. */
+@media (max-width: 900px) {
+  .mobile-nav,
+  .mobile-nav.is-open {
+    inset: 84px 0 0 0 !important;
+    background: #04182F !important;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    box-shadow: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .mobile-nav,
+  .mobile-nav.is-open { inset: 76px 0 0 0 !important; }
+}
