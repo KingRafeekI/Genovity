@@ -5,7 +5,7 @@ export default function Loading() {
     <div className="route-loader" role="status" aria-label="Loading Genovity">
       <div className="route-loader-orbit" aria-hidden="true" />
       <div className="route-loader-logo">
-        <Image src="/brand/genovity-logo-light.svg" alt="Genovity" width={607} height={180} priority />
+        <Image src="/brand/genovity-logo-dark.svg" alt="Genovity" width={607} height={180} priority />
       </div>
       <span className="route-loader-status">Genuinely innovative</span>
     </div>
