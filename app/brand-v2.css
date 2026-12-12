@@ -515,3 +515,8 @@ html, body { overflow-x: clip; }
   .route-loader::before, .route-loader::after, .route-loader-orbit, .route-loader-logo { animation: none; }
   html { scroll-behavior: auto; }
 }
+
+/* Team page: four leaders render as a balanced 2x2 grid on desktop. */
+@media (min-width: 901px) {
+  .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
