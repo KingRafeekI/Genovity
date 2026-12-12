@@ -34,9 +34,9 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className={`site-header${scrolled ? " is-scrolled" : ""}`}>
+    <header className={`site-header header-light${scrolled ? " is-scrolled" : ""}`}>
       <div className="header-inner container">
-        <BrandMark background="dark" priority />
+        <BrandMark background="light" priority />
         <nav className="desktop-nav" aria-label="Main navigation">
           {links.map(({ href, label, icon: Icon }) => <Link key={href} href={href}><Icon size={15} aria-hidden="true" />{label}</Link>)}
           <Link className="button button-primary header-cta" href="/contact/">Book a call <ArrowUpRight size={16} aria-hidden="true" /></Link>
