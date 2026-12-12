@@ -19,8 +19,16 @@
 .header-light .menu-toggle { color: var(--gv-navy) !important; border-color: rgba(6, 35, 69, .22) !important; }
 .header-light .menu-toggle:hover { color: var(--gv-burgundy) !important; border-color: var(--gv-burgundy) !important; }
 
-/* Mobile menu: a full-screen opaque panel. Nothing from the page shows through. */
+/* Mobile menu: a full-screen opaque panel. Nothing from the page shows through.
+   The header's backdrop-filter makes the header the containing block for a fixed
+   child, which collapsed the panel to the header's own height. Dropping the blur
+   while the menu is open restores the viewport as the containing block. */
 @media (max-width: 900px) {
+  .site-header:has(.mobile-nav.is-open) {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+
   .mobile-nav,
   .mobile-nav.is-open {
     inset: 84px 0 0 0 !important;
