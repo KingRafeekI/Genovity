@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Poppins } from "next/font/google";
 import "./globals.css";
-import "./brand-refresh.css";
 import "./brand-v2.css";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
