@@ -36,7 +36,7 @@ export default function ProductsPage() {
             <Link className="button button-primary" href="/products/star-suite/">Explore Star-Suite <ArrowUpRight size={17} aria-hidden="true" /></Link>
           </div>
           <div className="product-family-image">
-            <Image src="https://genovity.com/wp-content/uploads/2023/06/f8a6_vkpc_230125.png" alt="Genovity Star-Suite product portfolio" fill sizes="(max-width: 900px) 100vw, 48vw" unoptimized style={{objectFit:"contain",padding:"2rem"}} />
+            <Image src="https://images.unsplash.com/photo-1684117234094-02bf80b93297?auto=format&fit=crop&w=1600&q=88" alt="Telecommunications transmission mast against an open sky" fill sizes="(max-width: 900px) 100vw, 48vw" unoptimized style={{objectFit:"cover",objectPosition:"62% 42%"}} />
           </div>
         </div>
         <div className="container product-family-list">
