@@ -13,7 +13,7 @@ export default function ContactPage() {
     <>
       <section className="page-hero"><div className="container"><p className="eyebrow">CONTACT GENOVITY</p><h1>Let’s talk about the work ahead.</h1><p>Tell us about your software delivery needs and the environment you are working in.</p></div></section>
       <section className="section section-light"><div className="container contact-details-layout">
-        <div><p className="eyebrow">REACH THE TEAM</p><h2>Start with a conversation.</h2><p>Call or email Genovity to discuss offshore software development, banking technology, telecom and billing, testing, support or implementation.</p><a className="contact-booking-link" href="https://calendly.com/info-vng/30min" target="_blank" rel="noreferrer">Schedule a 30-minute conversation <ArrowUpRight size={16} aria-hidden="true" /></a></div>
+        <div><p className="eyebrow">REACH THE TEAM</p><h2>Start with a conversation.</h2><p>Call or email Genovity to discuss offshore software development, banking technology, telecom and billing, testing, support or implementation.</p><a className="contact-booking-link" href="mailto:info@genovity.com?subject=30-minute%20conversation" rel="noreferrer">Email us to schedule a 30-minute conversation <ArrowUpRight size={16} aria-hidden="true" /></a></div>
         <div className="contact-detail-list">
           <div><Phone aria-hidden="true"/><section><h3>Telephone</h3><a href="tel:+20238251849">+202 38 25 18 49</a><a href="tel:+201002233513">0100 223 3513</a></section></div>
           <div><Mail aria-hidden="true"/><section><h3>Email</h3><a href="mailto:info@genovity.com">info@genovity.com</a></section></div>
