@@ -658,7 +658,10 @@ body::before{content:"";position:fixed;z-index:-1;inset:0;pointer-events:none;op
 .value-graphic{height:210px;border-radius:3px 3px 34px 3px}
 .value-graphic img{transition:transform .8s cubic-bezier(.2,.7,.2,1);filter:saturate(.72)}
 .value-item:hover .value-graphic img{transform:scale(1.045)}
-.home-hero-photo,.team-hero-photo,.about-photo-hero-image{transform:scale(1.025);animation:photo-settle 1.2s cubic-bezier(.2,.7,.2,1) both}
+.team-hero-photo,.about-photo-hero-image{transform:scale(1.025);animation:photo-settle 1.2s cubic-bezier(.2,.7,.2,1) both}
+/* The home hero stays static: the blur-and-scale settle cost the largest contentful paint
+   on mobile (it is the LCP element and cannot be painted until the filter animation ends). */
+.home-hero-photo{transform:scale(1.025)}
 @keyframes photo-settle{from{transform:scale(1.09);filter:blur(2px)}to{transform:scale(1.025);filter:blur(0)}}
 
 /* Navigation and control micro-interactions */
