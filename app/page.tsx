@@ -20,6 +20,10 @@ const sectors = [
 export default function HomePage() {
   return (
     <>
+      <link rel="preconnect" href="https://images.unsplash.com" crossOrigin="anonymous" />
+      <link rel="preload" as="image" fetchPriority="high" href="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" media="(max-width: 620px)" />
+      <link rel="preload" as="image" fetchPriority="high" href="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2200&q=88" media="(min-width: 621px)" />
+
       <section className="hero-shell brand-hero">
         <div className="home-hero-photo" role="img" aria-label="Software professionals collaborating in a modern office" />
         <div className="home-hero-photo-shade" />

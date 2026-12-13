@@ -862,3 +862,11 @@ a:focus-visible,button:focus-visible{outline-offset:4px}
    Clip horizontal overflow at the root so it never turns into sideways scroll
    on narrow screens; no element on the site scrolls horizontally on purpose. */
 html,body{overflow-x:clip}
+
+/* Mobile hero: the desktop 2200px photo was the LCP element and wasted ~300 KB
+   on a 412px-wide viewport. Serve a 900px crop below 620px. */
+@media(max-width:620px){
+  .home-hero-photo{background-image:url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80")}
+}
+/* The 03 index over the dark Star-Suite panel measured 4.48:1; brighten it. */
+.home-star-suite .section-index{color:#EFD2D8!important}
