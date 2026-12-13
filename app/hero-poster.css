@@ -1,0 +1,52 @@
+/* Hero: the approved brand poster sits in its own 16:9 frame beside the copy on
+   desktop and full-bleed under the headline on a phone. It keeps its 16:9 frame
+   at every width, so nothing is ever cropped: the traveller and the arch stay
+   whole on the smallest screen. Loaded after brand-v2.css so it wins the hero
+   layout without editing that file. */
+
+.brand-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  gap: 0;
+  padding-block: clamp(6.5rem, 13vh, 9rem) clamp(2.5rem, 6vh, 4rem);
+}
+
+.brand-hero-ground {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse 55% 60% at 80% 18%, rgba(128, 40, 58, .26), transparent 70%),
+    linear-gradient(180deg, #04182F 0%, #062345 55%, #04182F 100%);
+}
+
+.brand-hero-poster { position: relative; z-index: 2; width: 100%; margin: clamp(1.3rem, 3.5vw, 1.9rem) 0; }
+
+.brand-hero-poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: 34% 50%;
+  border-radius: 2px;
+  box-shadow: 0 34px 70px -34px rgba(2, 16, 31, .9), 0 0 0 1px rgba(232, 237, 243, .1);
+}
+
+@media (min-width: 1024px) {
+  .brand-hero {
+    grid-template-columns: minmax(0, .98fr) minmax(0, 1.02fr);
+    grid-template-areas: "lead poster" "body poster";
+    align-content: center;
+    row-gap: 1.2rem;
+    column-gap: clamp(2.5rem, 5vw, 4.5rem);
+    padding-inline: max(var(--gv-gutter), calc((100vw - var(--gv-content)) / 2));
+  }
+  .brand-hero-lead { grid-area: lead; align-self: end; }
+  .brand-hero-body { grid-area: body; align-self: start; }
+  .brand-hero-poster { grid-area: poster; align-self: center; margin: 0; justify-self: end; }
+  .brand-hero > .container { width: 100%; max-width: none; margin-inline: 0; padding: 0; }
+  .brand-hero-content { max-width: 40rem; }
+  .brand-hero-content h1 { max-width: 22ch; }
+}
