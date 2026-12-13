@@ -1,38 +1,39 @@
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Star-Suite",
   description: "Explore the Genovity Star-Suite applications for customer management, eKYC, provisioning, mediation and work order management.",
-  alternates: { canonical: "/products/star-suite/" },
-};
+  path: "/products/star-suite/",
+});
 
 const modules = [
   {
     id:"01", name:"Star-CRM", summary:"A customer relationship management application for centralising customer information and service interactions.",
     features:["Contact records and communication history","Support tickets, enquiries and issue resolution","Reporting, dashboards and customer analytics","Email, calendar and collaboration integrations","Configurable workflows and automation"],
-    image:"https://genovity.com/wp-content/uploads/2023/06/f8a6_vkpc_230125.png"
+    image:"/products/star-suite/star-crm.webp"
   },
   {
     id:"02", name:"Star-eKYC", summary:"Digital identity verification and remote onboarding designed to reduce manual document handling.",
     features:["Identity document capture and scanning","Information extraction and biometric matching","Remote onboarding without in-person document submission","Compliance, security and privacy controls","Real-time verification results","Integration with existing systems and workflows"],
-    image:"https://genovity.com/wp-content/uploads/2023/06/Digital-Identity-Verification-2.png"
+    image:"/products/star-suite/digital-identity-verification.webp"
   },
   {
     id:"03", name:"Smart-Provisioning", summary:"User lifecycle and access provisioning workflows that reduce repetitive administration.",
     features:["User onboarding, updates and offboarding","Automated provisioning tasks and orchestration","Rules and policies for access provisioning","System integrations and synchronisation","Compliance logs and audit trails","Configurable workflows that scale with the organisation"],
-    image:"https://genovity.com/wp-content/uploads/2023/06/Lifecycle.png"
+    image:"/products/star-suite/lifecycle.webp"
   },
   {
     id:"04", name:"Star-Mediation", summary:"Telecom data collection, transformation and enrichment for operational and billing environments.",
     features:["Collection from network elements, switches and call-detail records","Support for IP, traditional telephony and proprietary formats","Normalization, enrichment and timestamp transformation","Correlation of data from multiple sources","High-volume processing and performance optimisation"],
-    image:"https://genovity.com/wp-content/uploads/2023/06/data-collection.png"
+    image:"/products/star-suite/data-collection.webp"
   },
   {
     id:"05", name:"Star-WorkOrder", summary:"Work order management from request submission through dispatch, scheduling and completion.",
     features:["Work request creation, prioritisation and lifecycle tracking","Task assignment, dispatch and notifications","Resource allocation based on skills and availability","Documents, images and manuals attached to work orders","Performance reports and resource utilisation insights","Integrations with asset, inventory and CRM systems"],
-    image:"https://genovity.com/wp-content/uploads/2023/06/tracking.png"
+    image:"/products/star-suite/tracking.webp"
   },
 ];
 

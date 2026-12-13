@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight, Check } from "lucide-react";
 import Image from "next/image";
 import { serviceDetails, getService } from "@/content/services";
+import { pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -27,12 +28,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const service = getService(slug);
   if (!service) return { title: "Service not found" };
-  return {
+  return pageMetadata({
     title: service.title,
     description: service.summary,
-    alternates: { canonical: `/services/${service.slug}/` },
-    openGraph: { title: service.title, description: service.summary, url: `https://genovity.com/services/${service.slug}/`, type: "website" }
-  };
+    path: `/services/${service.slug}/`,
+  });
 }
 
 export default async function ServiceDetailPage({ params }: Props) {

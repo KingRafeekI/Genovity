@@ -1,12 +1,13 @@
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "About Genovity",
   description: "Discover Genovity's mission, vision and core values, and learn about our technology work from Cairo, Egypt.",
-  alternates: { canonical: "/about/" },
-};
+  path: "/about/",
+});
 
 const values = [
   { title: "Innovation", note: "We foster creative thinking and explore new ideas to deliver value and drive continuous progress.", image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=85" },

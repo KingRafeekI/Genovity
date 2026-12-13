@@ -1,11 +1,12 @@
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Insights",
   description: "Technical articles and updates from Genovity on software delivery, banking technology and telecom systems.",
-  alternates: { canonical: "/blog/" },
-};
+  path: "/blog/",
+});
 
 export default function BlogPage() {
   return (

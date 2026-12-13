@@ -1,11 +1,12 @@
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "AppGen",
   description: "Genovity AppGen is an application generator platform for low-code, scalable, multilingual, cloud-based enterprise applications for web and mobile.",
-  alternates: { canonical: "/products/appgen/" },
-};
+  path: "/products/appgen/",
+});
 
 export default function AppGenPage() {
   return (

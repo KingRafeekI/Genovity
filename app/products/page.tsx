@@ -1,12 +1,13 @@
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Products & Platforms",
   description: "Explore Genovity Star-Suite, Express Development and software platforms for telecom and business operations.",
-  alternates: { canonical: "/products/" },
-};
+  path: "/products/",
+});
 
 const starProducts = [
   { name: "Star-CRM", detail: "Customer relationship management with contact records, service requests, interaction history, reporting, analytics and configurable workflows." },

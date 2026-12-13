@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { Menu, X, BriefcaseBusiness, Layers3, Building2, UsersRound, Mail, ArrowUpRight } from "lucide-react";
 import { BrandMark } from "@/components/brand-mark";
 
@@ -14,6 +15,7 @@ const links = [
 ];
 
 export function Header() {
+  const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -38,7 +40,7 @@ export function Header() {
       <div className="header-inner container">
         <BrandMark background="light" priority />
         <nav className="desktop-nav" aria-label="Main navigation">
-          {links.map(({ href, label, icon: Icon }) => <Link key={href} href={href}><Icon size={15} aria-hidden="true" />{label}</Link>)}
+          {links.map(({ href, label, icon: Icon }) => <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined}><Icon size={15} aria-hidden="true" />{label}</Link>)}
           <Link className="button button-primary header-cta" href="/contact/">Book a call <ArrowUpRight size={16} aria-hidden="true" /></Link>
         </nav>
         <button className="menu-toggle" type="button" aria-label={open ? "Close navigation" : "Open navigation"} aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen((value) => !value)}>
@@ -46,7 +48,7 @@ export function Header() {
         </button>
       </div>
       <nav id="mobile-navigation" className={`mobile-nav${open ? " is-open" : ""}`} aria-label="Mobile navigation" aria-hidden={!open} inert={!open}>
-        {links.map(({ href, label, icon: Icon }) => <Link key={href} href={href} onClick={() => setOpen(false)}><Icon size={19} aria-hidden="true" />{label}<ArrowUpRight size={17} aria-hidden="true" /></Link>)}
+        {links.map(({ href, label, icon: Icon }) => <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined} onClick={() => setOpen(false)}><Icon size={19} aria-hidden="true" />{label}<ArrowUpRight size={17} aria-hidden="true" /></Link>)}
         <a href="tel:+20238251849">+202 38 25 18 49</a>
         <Link className="button button-primary" href="/contact/" onClick={() => setOpen(false)}>Book a call</Link>
       </nav>

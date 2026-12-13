@@ -1,6 +1,14 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight, Code2, Network, ShieldCheck } from "lucide-react";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Genovity | Offshore Software Engineering",
+  description: "Genovity builds, tests and supports software for banking, telecom and product companies. Delivery from Cairo, Egypt.",
+  path: "/",
+  absoluteTitle: true,
+});
 
 const sectors = [
   { number: "01", title: "Banking technology", detail: "Software delivery and technology support for banking environments.", href: "/services/banking-technology/", icon: ShieldCheck },

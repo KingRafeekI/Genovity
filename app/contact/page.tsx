@@ -1,12 +1,12 @@
+import { pageMetadata } from "@/lib/seo";
 import { MapPin, Phone, Mail, ArrowUpRight } from "lucide-react";
 import { ContactForm } from "@/components/contact-form";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Contact",
   description: "Contact Genovity in 6th of October City, Cairo, Egypt by telephone or email to discuss software services and products.",
-  alternates: { canonical: "/contact/" },
-  openGraph: { title: "Contact Genovity", description: "Discuss software delivery, banking technology, telecom and product requirements with Genovity.", url: "https://genovity.com/contact/", type: "website" },
-};
+  path: "/contact/",
+});
 
 export default function ContactPage() {
   return (

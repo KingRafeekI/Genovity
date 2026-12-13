@@ -1,12 +1,13 @@
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Management Team",
   description: "Meet the founders and management team behind Genovity.",
-  alternates: { canonical: "/team/" },
-};
+  path: "/team/",
+});
 
 const leaders = [
   { name: "Ehab Omran", role: "Founder & Chief Executive Officer", image: "/team/ehab-omran.webp", bio: "Ehab has more than 30 years of experience in the IT sector, spanning technical and support services, direct sales, executive management and business development.", linkedin: "https://www.linkedin.com/in/ehab-omran-98946070/" },

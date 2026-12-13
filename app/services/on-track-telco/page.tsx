@@ -1,7 +1,12 @@
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
-export const metadata={title:"On-Track Expert Services for Telecom",description:"Telecom technology consulting, system integration, data migration and project management from Genovity.",alternates:{canonical:"/services/on-track-telco/"}};
+export const metadata = pageMetadata({
+  title: "On-Track Expert Services for Telecom",
+  description: "Telecom technology consulting, system integration, data migration and project management from Genovity.",
+  path: "/services/on-track-telco/",
+});
 
 const capabilities=[
  ["BSS / OSS","Business and operational support systems across telecom service environments."],

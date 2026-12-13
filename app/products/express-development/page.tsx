@@ -1,11 +1,12 @@
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Express Development",
   description: "Genovity Express Development tools help accelerate software development cycles, productivity and delivery.",
-  alternates: { canonical: "/products/express-development/" },
-};
+  path: "/products/express-development/",
+});
 
 const stages=["Requirement analysis","Test planning","Test design","Test execution","Reporting","Retesting"];
 

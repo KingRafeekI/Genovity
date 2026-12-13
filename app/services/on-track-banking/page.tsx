@@ -1,7 +1,12 @@
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
-export const metadata={title:"On-Track Expert Services for Banking",description:"Independent banking technology consulting, solution evaluation and delivery support for conventional and Islamic financial institutions.",alternates:{canonical:"/services/on-track-banking/"}};
+export const metadata = pageMetadata({
+  title: "On-Track Expert Services for Banking",
+  description: "Independent banking technology consulting, solution evaluation and delivery support for conventional and Islamic financial institutions.",
+  path: "/services/on-track-banking/",
+});
 
 const areas=["Core banking systems","Customer relationship management","Payment solutions","Digital banking"];
 

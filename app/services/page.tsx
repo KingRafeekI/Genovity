@@ -1,13 +1,14 @@
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { siteContent } from "@/content/site";
 import { SectionHeading } from "@/components/sections";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Software Services",
   description: "Explore Genovity's offshore software development, banking technology, telecom, testing, support and implementation services.",
-  alternates: { canonical: "/services/" },
-};
+  path: "/services/",
+});
 
 export default function ServicesPage() {
   return (
