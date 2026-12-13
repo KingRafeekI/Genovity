@@ -20,15 +20,19 @@ const sectors = [
 export default function HomePage() {
   return (
     <>
-      <link rel="preload" as="image" fetchPriority="high" href="/hero/hero-mobile.webp" media="(max-width: 620px)" />
-      <link rel="preload" as="image" fetchPriority="high" href="/hero/hero-desktop.webp" media="(min-width: 621px)" />
+      <link rel="preload" as="image" fetchPriority="high" href="/hero/genovity-poster-1000.webp" media="(max-width: 1023px)" />
+      <link rel="preload" as="image" fetchPriority="high" href="/hero/genovity-poster.webp" media="(min-width: 1024px)" />
 
       <section className="hero-shell brand-hero">
-        <img className="home-hero-photo" src="/hero/hero-mobile.webp" srcSet="/hero/hero-mobile.webp 900w, /hero/hero-desktop.webp 1800w" sizes="100vw" alt="Software professionals collaborating in a modern office" fetchPriority="high" decoding="async" width={1800} height={1200} />
-        <div className="home-hero-photo-shade" />
-        <div className="container hero-content brand-hero-content">
+        <div className="brand-hero-ground" aria-hidden="true" />
+        <div className="container hero-content brand-hero-content brand-hero-lead">
           <p className="eyebrow"><span className="eyebrow-line" /> GENUINELY INNOVATIVE</p>
           <h1>Technology expertise.<br /><span>Business understanding.</span></h1>
+        </div>
+        <figure className="brand-hero-poster">
+          <img src="/hero/genovity-poster.webp" srcSet="/hero/genovity-poster-1000.webp 1000w, /hero/genovity-poster.webp 1600w" sizes="(max-width: 1023px) 100vw, 46vw" alt="Illustration of a traveller with a case walking past a stone arch toward a low sun, with communication towers on the horizon" fetchPriority="high" decoding="async" width={1600} height={900} />
+        </figure>
+        <div className="container hero-content brand-hero-content brand-hero-body">
           <p className="hero-lede">Genovity is an Egypt-based software solutions company working across banking, telecommunications and software businesses — combining engineering services with technology built around real operational needs.</p>
           <div className="hero-actions">
             <Link className="button button-primary" href="/contact/">Discuss a requirement <ArrowUpRight size={17} aria-hidden="true" /></Link>
@@ -37,7 +41,7 @@ export default function HomePage() {
           <div className="hero-signature"><span>CAIRO, EGYPT</span><i /><span>BANKING TECHNOLOGY</span><i /><span>TELECOMMUNICATIONS</span></div>
         </div>
         <div className="home-hero-image-credit">ENGINEERING · CONSULTING · DELIVERY</div>
-            </section>
+      </section>
 
       <section className="home-introduction section section-light">
         <div className="container home-introduction-grid">
