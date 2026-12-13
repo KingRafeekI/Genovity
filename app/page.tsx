@@ -64,7 +64,7 @@ export default function HomePage() {
         <div className="container home-capability-inner"><div><p className="eyebrow"><span className="section-index">04</span> HOW WE WORK</p><h2>Clear scope. Thoughtful delivery. Accountable handover.</h2></div><div><p>We begin by understanding your operating environment and requirements, then align the right capabilities around the agreed work.</p><Link className="text-link" href="/services/">See how our services fit together <ArrowUpRight size={17} /></Link></div></div>
       </section>
 
-      <section className="section section-light linkedin-band">
+      <section className="linkedin-band">
         <div className="container linkedin-band-inner">
           <div className="linkedin-band-copy">
             <p className="eyebrow">FOLLOW GENOVITY</p>
