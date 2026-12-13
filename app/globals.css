@@ -840,3 +840,14 @@ a:focus-visible,button:focus-visible{outline-offset:4px}
 @media(max-width:900px){.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.team-person-photo,.team-person-3 .team-person-photo,.team-person-5 .team-person-photo{aspect-ratio:4/5}}
 @media(max-width:560px){.team-grid{grid-template-columns:1fr;gap:2.5rem}.team-person{max-width:430px;margin-inline:auto}.team-person-photo,.team-person-3 .team-person-photo,.team-person-5 .team-person-photo{aspect-ratio:4/5}}
 @media(max-width:900px){.menu-toggle{display:inline-flex!important;visibility:visible!important;opacity:1!important}.mobile-nav{display:flex!important}}
+
+/* LinkedIn company page link (official mark, brand blue) */
+.header-social{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;border:1px solid var(--color-border);background:var(--color-white);transition:border-color .18s ease,box-shadow .18s ease}
+.header-social:hover,.header-social:focus-visible{border-color:#0A66C2;box-shadow:0 0 0 3px rgba(10,102,194,.16)}
+.mobile-nav-social{display:inline-flex;align-items:center;gap:.6rem;font-weight:600}
+.linkedin-band-inner{display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.linkedin-band-copy h2{margin:.2rem 0 .5rem}
+.linkedin-band-copy p{margin:0;max-width:46ch}
+.linkedin-button{display:inline-flex;align-items:center;justify-content:center;gap:.7rem;min-height:48px;padding:.9rem 1.4rem;border-radius:999px;background:#0A66C2;color:#fff;font-weight:600;text-decoration:none}
+.linkedin-button:hover,.linkedin-button:focus-visible{background:#004182;color:#fff}
+@media(max-width:560px){.linkedin-band-inner{gap:1.25rem}.linkedin-button{width:100%}}
