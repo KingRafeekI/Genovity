@@ -16,7 +16,11 @@ export function ScrollReveal() {
       return;
     }
 
-    targets.forEach((el, index) => {
+    // Only animate what is still below the fold. Hiding the hero behind the
+    // reveal transition pushed the largest contentful paint out to ~6s.
+    const below = targets.filter((el) => el.getBoundingClientRect().top > window.innerHeight * 0.9);
+
+    below.forEach((el, index) => {
       el.setAttribute("data-reveal", "");
       el.classList.remove("is-visible");
       el.classList.remove("reveal-delay-1", "reveal-delay-2", "reveal-delay-3");
@@ -32,7 +36,7 @@ export function ScrollReveal() {
       });
     }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
 
-    targets.forEach((el) => observer.observe(el));
+    below.forEach((el) => observer.observe(el));
     return () => observer.disconnect();
   }, [pathname]);
 
