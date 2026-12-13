@@ -520,3 +520,13 @@ html, body { overflow-x: clip; }
 @media (min-width: 901px) {
   .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
 }
+
+/* Accessibility and hero-width fixes, 13 Dec 2026 (WCAG AA 4.5:1 on the seven failing labels). */
+.home-section-heading .eyebrow,
+section.home-sectors a.text-link,
+.product-family-row .product-family-number,
+.service-specific-note span { color: #9B5A69 !important; }
+.home-star-suite-grid .section-index { color: #C58B98 !important; }
+@media (max-width: 480px) {
+  .home-hero-photo { transform: none !important; }
+}
