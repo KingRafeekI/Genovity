@@ -525,7 +525,8 @@ html, body { overflow-x: clip; }
 .home-section-heading .eyebrow,
 section.home-sectors a.text-link,
 .product-family-row .product-family-number,
-.service-specific-note span { color: #9B5A69 !important; }
+.service-specific-note:last-of-type span { color: #9B5A69 !important; }
+.service-specific-note:first-of-type span { color: #D6A6B0 !important; }
 .home-star-suite-grid .section-index { color: #C58B98 !important; }
 @media (max-width: 480px) {
   .home-hero-photo { transform: none !important; }
