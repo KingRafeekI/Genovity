@@ -531,3 +531,6 @@ section.home-sectors a.text-link,
 @media (max-width: 480px) {
   .home-hero-photo { transform: none !important; }
 }
+
+/* The 03 index over the dark Star-Suite panel measured 4.48:1 against #04182f. */
+.home-star-suite .home-star-suite-grid .section-index { color: #F2DCE0 !important; }

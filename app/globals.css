@@ -580,7 +580,7 @@ body::before{content:"";position:fixed;z-index:-1;inset:0;pointer-events:none;op
 
 /* Photography-led visual system */
 .home-hero-photo,.home-hero-photo-shade{position:absolute;inset:0}
-.home-hero-photo{z-index:-2;background-image:url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2200&q=88");background-size:cover;background-position:center 42%}
+.home-hero-photo{z-index:-2;background-image:url("/hero/hero-desktop.webp");background-size:cover;background-position:center 42%}
 .home-hero-photo-shade{z-index:-1;background:linear-gradient(90deg,rgba(4,24,47,.96) 0%,rgba(4,24,47,.87) 43%,rgba(4,24,47,.34) 100%),linear-gradient(0deg,rgba(4,24,47,.38),transparent 45%)}
 .brand-hero{background:#04182F}
 .brand-hero-content{max-width:var(--content-width)}
@@ -642,7 +642,7 @@ body::before{content:"";position:fixed;z-index:-1;inset:0;pointer-events:none;op
 
 
 /* Fluid editorial visual language: non-figurative imagery, restrained texture and motion */
-.home-hero-photo{background-image:url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2200&q=88");background-position:center 48%;filter:saturate(.72) contrast(1.06)}
+.home-hero-photo{background-image:url("/hero/hero-desktop.webp");background-position:center 48%;filter:saturate(.72) contrast(1.06)}
 .team-hero-photo{background-image:url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2200&q=88");background-position:center 48%}
 .team-culture-image{background-image:url("https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1600&q=88")}
 .about-photo-hero-image{background-image:url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=2200&q=88")}
@@ -866,7 +866,7 @@ html,body{overflow-x:clip}
 /* Mobile hero: the desktop 2200px photo was the LCP element and wasted ~300 KB
    on a 412px-wide viewport. Serve a 900px crop below 620px. */
 @media(max-width:620px){
-  .home-hero-photo{background-image:url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80")}
+  .home-hero-photo{background-image:url("/hero/hero-mobile.webp")}
 }
 /* The 03 index over the dark Star-Suite panel measured 4.48:1; brighten it. */
 .home-star-suite .section-index{color:#EFD2D8!important}
