@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight, Code2, Network, ShieldCheck } from "lucide-react";
+import { LINKEDIN_URL, LinkedInMark } from "@/components/linkedin-link";
 
 const sectors = [
   { number: "01", title: "Banking technology", detail: "Software delivery and technology support for banking environments.", href: "/services/banking-technology/", icon: ShieldCheck },
@@ -53,6 +54,20 @@ export default function HomePage() {
 
       <section className="home-capability-note section section-light">
         <div className="container home-capability-inner"><div><p className="eyebrow"><span className="section-index">04</span> HOW WE WORK</p><h2>Clear scope. Thoughtful delivery. Accountable handover.</h2></div><div><p>We begin by understanding your operating environment and requirements, then align the right capabilities around the agreed work.</p><Link className="text-link" href="/services/">See how our services fit together <ArrowUpRight size={17} /></Link></div></div>
+      </section>
+
+      <section className="section section-light linkedin-band">
+        <div className="container linkedin-band-inner">
+          <div className="linkedin-band-copy">
+            <p className="eyebrow">FOLLOW GENOVITY</p>
+            <h2>Genovity on LinkedIn</h2>
+            <p>Company news and updates from the Genovity page on LinkedIn.</p>
+          </div>
+          <a className="linkedin-button" href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" aria-label="Follow Genovity on LinkedIn (opens in a new tab)">
+            <LinkedInMark size={26} />
+            <span>Follow Genovity on LinkedIn</span>
+          </a>
+        </div>
       </section>
 
       <section className="contact-band home-contact-band"><div className="container contact-band-inner"><div><p className="eyebrow">START A CONVERSATION</p><h2>Let’s discuss what your business needs.</h2><p>Talk to Genovity about software delivery, banking technology or telecom requirements.</p></div><Link className="button button-light" href="/contact/">Contact Genovity <ArrowUpRight size={17} /></Link></div></section>
