@@ -857,3 +857,8 @@ a:focus-visible,button:focus-visible{outline-offset:4px}
 /* Keep the decorative blobs inside their section: inset-inline-end:-10% on the
    blob pseudo-elements was pushing 39px of horizontal scroll at 390px. */
 .home-introduction,.home-sectors,.purpose-section,.values-section,.team-leadership,.product-family-section,.starsuite-modules{overflow-x:clip}
+
+/* Decorative artwork is positioned past its box edge (blobs, glows, rings).
+   Clip horizontal overflow at the root so it never turns into sideways scroll
+   on narrow screens; no element on the site scrolls horizontally on purpose. */
+html,body{overflow-x:clip}
