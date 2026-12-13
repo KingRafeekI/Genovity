@@ -852,3 +852,7 @@ a:focus-visible,button:focus-visible{outline-offset:4px}
 .linkedin-button{display:inline-flex;align-items:center;justify-content:center;gap:.7rem;min-height:48px;padding:.9rem 1.5rem;border-radius:999px;background:#0A66C2;color:#fff;font-weight:600;text-decoration:none;white-space:nowrap}
 .linkedin-button:hover,.linkedin-button:focus-visible{background:#004182;color:#fff}
 @media(max-width:560px){.linkedin-band-inner{gap:1.25rem}.linkedin-button{width:100%;white-space:normal}}
+
+/* Keep the decorative blobs inside their section: inset-inline-end:-10% on the
+   blob pseudo-elements was pushing 39px of horizontal scroll at 390px. */
+.home-introduction,.home-sectors,.purpose-section,.values-section,.team-leadership,.product-family-section,.starsuite-modules{overflow-x:clip}
