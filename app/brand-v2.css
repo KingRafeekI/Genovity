@@ -538,3 +538,7 @@ section.home-sectors a.text-link,
 /* Two-tone focus ring: the burgundy outline alone was 1.6:1 on the navy hero.
    White sits against the element, burgundy halo shows on light sections. */
 :focus-visible { outline: 2px solid #FFFFFF; outline-offset: 2px; box-shadow: 0 0 0 4px rgba(128, 40, 58, .95); }
+
+/* The hero is a real <img> so the browser discovers it in the HTML instead of
+   waiting for the stylesheet (image discovery was 509ms as a CSS background). */
+img.home-hero-photo{width:100%;height:100%;object-fit:cover;object-position:center 48%;background-image:none}

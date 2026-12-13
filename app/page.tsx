@@ -24,7 +24,7 @@ export default function HomePage() {
       <link rel="preload" as="image" fetchPriority="high" href="/hero/hero-desktop.webp" media="(min-width: 621px)" />
 
       <section className="hero-shell brand-hero">
-        <div className="home-hero-photo" role="img" aria-label="Software professionals collaborating in a modern office" />
+        <img className="home-hero-photo" src="/hero/hero-mobile.webp" srcSet="/hero/hero-mobile.webp 900w, /hero/hero-desktop.webp 1800w" sizes="100vw" alt="Software professionals collaborating in a modern office" fetchPriority="high" decoding="async" width={1800} height={1200} />
         <div className="home-hero-photo-shade" />
         <div className="container hero-content brand-hero-content">
           <p className="eyebrow"><span className="eyebrow-line" /> GENUINELY INNOVATIVE</p>
