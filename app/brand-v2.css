@@ -534,3 +534,7 @@ section.home-sectors a.text-link,
 
 /* The 03 index over the dark Star-Suite panel measured 4.48:1 against #04182f. */
 .home-star-suite .home-star-suite-grid .section-index { color: #F2DCE0 !important; }
+
+/* Two-tone focus ring: the burgundy outline alone was 1.6:1 on the navy hero.
+   White sits against the element, burgundy halo shows on light sections. */
+:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 2px; box-shadow: 0 0 0 4px rgba(128, 40, 58, .95); }

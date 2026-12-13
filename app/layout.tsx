@@ -57,7 +57,7 @@ export default function RootLayout({
         <a className="skip-link" href="#main-content">Skip to content</a>
         <Header />
         <ScrollReveal />
-        <main id="main-content">{children}</main>
+        <main id="main-content" tabIndex={-1}>{children}</main>
         <Footer />
       </body>
     </html>
