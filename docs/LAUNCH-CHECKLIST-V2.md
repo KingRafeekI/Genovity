@@ -21,6 +21,7 @@ Written 13 December 2026. Facts as they stand today; every step below has a chec
 1. Content decisions closed (King): Express Development Platforms and D2k2Ang descriptions, AppGen ship/hide, certification and partner claims, Star-CRM / Star-Framework naming, team names and titles, approval of the published telco article body.
 2. Contact details verified by a human: `info@genovity.com` receives mail, `+202 38 25 18 49` and `0100 223 3513` answer.
 3. Decide the form: keep the mailto fallback (no storage, no privacy change) or configure `NEXT_PUBLIC_FORM_ENDPOINT` and update the Privacy page to match.
+   **Before any launch, whatever is decided:** the developer-facing note under the submit button ("Without a configured form endpoint, this form opens your email application. Nothing is submitted to or stored by this website.") and the "If no email application opened, copy the prepared enquiry" line must be replaced with client-facing copy. A visitor reading them concludes the site is unfinished. Main flagged this on 14 Dec; the King is deciding the receiving route (Cloudflare Email Routing, or a paid service) and nothing on the form changes until he answers.
 4. Merge `design/brand-v2` into `main`; let Pages build production.
    - Check: `https://genovity.pages.dev/` shows the v2 design; every route returns 200; no console errors.
 5. Re-run the redirect map against the new production build: every source path in `public/_redirects` returns 301 to the right target.
