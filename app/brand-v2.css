@@ -542,3 +542,33 @@ section.home-sectors a.text-link,
 /* The hero is a real <img> so the browser discovers it in the HTML instead of
    waiting for the stylesheet (image discovery was 509ms as a CSS background). */
 img.home-hero-photo{width:100%;height:100%;object-fit:cover;object-position:center 48%;background-image:none}
+
+
+/* ---- How we work ---- */
+.how-steps{display:grid;gap:18px;margin-top:26px}
+.how-step{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:22px;border:1px solid rgba(6,35,69,.10);border-radius:16px;background:#fff}
+.how-step-n{font-family:var(--font-aime,inherit);font-size:22px;color:#80283a;letter-spacing:.04em}
+.how-step h3{margin:0 0 8px;font-size:20px;color:#062345}
+.how-step p{margin:0 0 8px;line-height:1.65;color:#3d4a5c}
+.how-step-gives{margin:0;font-size:14px;color:#5a6779}
+.how-step-gives strong{color:#062345}
+.how-models-intro{max-width:62ch;color:#dfe4ee;margin:10px 0 0}
+.how-models{display:grid;gap:18px;margin-top:26px}
+.how-model{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:22px}
+.how-model h3{margin:0 0 6px;font-size:20px;color:#fff}
+.how-model-best{margin:0 0 14px;color:#F2DCE0;font-size:15px;line-height:1.6}
+.how-model ul,.how-asks{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.how-model li,.how-asks li{display:grid;grid-template-columns:20px 1fr;gap:10px;align-items:start;font-size:15px;line-height:1.6}
+.how-model li{color:#e6eaf2}
+.how-model li svg{color:#F2DCE0;margin-top:2px}
+.how-asks{margin:20px 0 28px;color:#3d4a5c}
+.how-asks svg{color:#80283a;margin-top:2px}
+@media (min-width:768px){.how-models{grid-template-columns:repeat(3,1fr)}.how-steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.how-step{grid-template-columns:1fr;gap:8px;padding:18px}}
+
+/* Contact form extras: an invisible honeypot field and the copy fallback. */
+.contact-honeypot{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.contact-copy{margin-top:16px;display:grid;gap:10px}
+.contact-copy p{margin:0;font-size:14px}
+.contact-copy textarea{width:100%;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;padding:12px;border-radius:10px;border:1px solid rgba(6,35,69,.18)}
+.contact-copy .button{justify-self:start}

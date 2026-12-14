@@ -10,12 +10,15 @@ const contactEmail = "info@genovity.com";
 export function ContactForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
   const [message, setMessage] = useState("");
+  const [prepared, setPrepared] = useState("");
+  const [copied, setCopied] = useState(false);
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
     if (!form.reportValidity()) return;
     const data = Object.fromEntries(new FormData(form).entries());
+    if (String(data.website || "").trim() !== "") { form.reset(); setStatus("success"); setMessage("Thank you."); return; }
     setStatus("sending");
     setMessage("");
 
@@ -48,6 +51,14 @@ export function ContactForm() {
       "Message:",
       String(data.message),
     ].join("\n"));
+    const plain = [
+      `To: ${contactEmail}`,
+      `Subject: ${decodeURIComponent(subject)}`,
+      "",
+      decodeURIComponent(body),
+    ].join("\n");
+    setPrepared(plain);
+    setCopied(false);
     window.location.href = `mailto:${contactEmail}?subject=${subject}&body=${body}`;
     setStatus("success");
     setMessage("Your email application should open with the enquiry prepared. The website does not store this information.");
@@ -98,11 +109,24 @@ export function ContactForm() {
       <div className="form-field form-field-wide form-consent">
         <label><input type="checkbox" name="consent" value="yes" required /> I agree to use the information above to respond to this enquiry. Please read the <Link href="/privacy/">privacy notice</Link>.</label>
       </div>
+      <div className="contact-honeypot" aria-hidden="true">
+        <label htmlFor="contact-website">Website</label>
+        <input id="contact-website" name="website" tabIndex={-1} autoComplete="off" />
+      </div>
       <div className="form-field-wide form-submit-row">
         <button className="button button-primary" type="submit" disabled={status === "sending"}>{status === "sending" ? "Preparing…" : endpoint ? "Send enquiry" : "Prepare email"}</button>
         <p className="form-note">Without a configured form endpoint, this form opens your email application. Nothing is submitted to or stored by this website.</p>
       </div>
       <p className={`form-status form-status-${status}`} role="status" aria-live="polite">{message}</p>
+      {prepared && (
+        <div className="form-field-wide contact-copy">
+          <p>If no email application opened, copy the prepared enquiry and send it to {contactEmail}.</p>
+          <button type="button" className="button button-secondary" onClick={async () => {
+            try { await navigator.clipboard.writeText(prepared); setCopied(true); } catch { setCopied(false); }
+          }}>{copied ? "Copied" : "Copy the enquiry"}</button>
+          <textarea readOnly value={prepared} rows={8} aria-label="Prepared enquiry" />
+        </div>
+      )}
     </form>
   );
 }

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import { Menu, X, BriefcaseBusiness, Layers3, Building2, UsersRound, Mail, ArrowUpRight } from "lucide-react";
+import { Menu, X, BriefcaseBusiness, Layers3, Building2, UsersRound, Mail, ArrowUpRight, Workflow } from "lucide-react";
 import { BrandMark } from "@/components/brand-mark";
 import { LINKEDIN_URL, LinkedInMark } from "@/components/linkedin-link";
 
@@ -11,6 +11,7 @@ const links = [
   { href: "/services/", label: "Services", icon: BriefcaseBusiness },
   { href: "/products/", label: "Products", icon: Layers3 },
   { href: "/about/", label: "About", icon: Building2 },
+  { href: "/how-we-work/", label: "How we work", icon: Workflow },
   { href: "/team/", label: "Team", icon: UsersRound },
   { href: "/contact/", label: "Contact", icon: Mail },
 ];

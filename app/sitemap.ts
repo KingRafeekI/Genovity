@@ -4,7 +4,7 @@ import type { MetadataRoute } from "next";
 
 const routes = [
   "/", "/services/", "/products/", "/products/star-suite/", "/products/appgen/", "/products/express-development/",
-  "/about/", "/team/", "/contact/", "/privacy/", "/blog/",
+  "/about/", "/how-we-work/", "/team/", "/contact/", "/privacy/", "/blog/",
   "/services/offshore-software-development/",
   "/services/software-testing-and-qc/",
   "/services/application-support/",

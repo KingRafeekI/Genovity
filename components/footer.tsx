@@ -9,7 +9,7 @@ export function Footer() {
           <BrandMark background="dark" />
           <p className="footer-description">Software engineering and delivery from Cairo, Egypt.</p>
         </div>
-        <div><h2>Company</h2><Link href="/about/">About</Link><Link href="/team/">Team</Link><Link href="/blog/">Insights</Link></div>
+        <div><h2>Company</h2><Link href="/about/">About</Link><Link href="/how-we-work/">How we work</Link><Link href="/team/">Team</Link><Link href="/blog/">Insights</Link></div>
         <div><h2>Explore</h2><Link href="/services/">Services</Link><Link href="/products/">Products</Link><Link href="/contact/">Contact</Link></div>
         <div>
           <h2>Find us</h2>
